@@ -1,0 +1,18 @@
+URL: https://docs.eluv.io/docs/access-control/manage/
+
+Managing Access Groups
+As mentioned in [Concepts](https://docs.eluv.io/getting-started/concepts/#users-and-access-groups), Access Groups can be used as a basic way to grant users access to operate the tenancy’s administrative functions and its content.
+Create an Access Group
+- As a member of the Tenant Admins group, go to
+[Access Groups](https://contentfabric.io/apps/Eluvio%20Fabric%20Browser/#/access-groups)in the Eluvio Fabric Browser sidebar, then click “New Access Group”. - Fill in the name and description - nothing else required.
+- Click Submit. The new group should now show in the list of Access Groups.
+Access Groups cannot be deleted.
+Add or Remove Group Members
+Group managers can add and remove users (as well as add or remove other managers).
+-
+As a manager of the group, select the Access Group from the
+[Access Groups](https://contentfabric.io/apps/Eluvio%20Fabric%20Browser/#/access-groups) -
+Select “More Options” then “Add Member”
+-
+Paste the address of the new member and tick the Manager box if this member also should have the ability to modify the group’s members. Then click Submit.
+To remove a group member while viewing an Acccess Group’s details, click the “X” button on the right of the row containing the member’s account information.

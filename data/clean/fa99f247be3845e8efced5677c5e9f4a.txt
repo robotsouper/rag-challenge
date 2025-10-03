@@ -1,0 +1,30 @@
+URL: https://eluv.io/monetization/embeddable-player
+
+Learn about the latest release Bangkok in this comprehensive white paper covering the advances in full stack streaming, live broadcast distribution, and our inline video intelligence.
+Universal embeddable browser player for automatic authorization and streaming of any playable content type from a global URL on the Content Fabric.
+The Eluvio Embeddable Player is an open source embeddable player for automatic authorization and streaming of any playable or renderablhe content type (video, images, galleries, albums, etc). The player supports streaming playout from a universal URL on the Content Fabric and can be embedded as a standalone URL or iFrame on all major desktop and mobile browsers, or web-based Connected TV platforms. It supports live, catch-up live, on-demand streaming, multi-item playlists, subtitles, captions, and multi-audio switching.
+The player provides seamless support for all Fabric content security features: all authorization modes including OAuth, custom, or wallet authorization and ticket codes; secure per-session trustless encryption and DRM; and configurable fine-grained enforcement and revocation of authorization tokens via Fabric policy per source object/offering. The latest v2 version includes support for an ultra-low latency profile providing 3-4 second end-to-end playout latencies with standard HLS. It also has a new expanded UI with built-in indicators for live, on screen titles plus metadata, and configurable multi-view switching.
+Content Fabric Application Suite
+Key Features
+- URL/iFrame embeddable player for streaming playout from a global
+- URL on the Content Fabric
+- Live, catch-up live, on-demand streaming
+- Start, pause, seek and rewind
+- Multi-item playlists
+- Multiple audio tracks, subtitles, and captions with dynamic selection
+- Automatically switches between portrait and landscape modes
+- New Ultra-low latency, low latency and standard profiles
+- New Configurable multi-view switching
+- New on screen and below player titles and expandable metadata
+- Also renders images, galleries and album types
+- Authorization via OAuth, custom, wallet, and ticket codes
+- Secure per-session trustless encryption and DRM
+- Enforcement and revocation of authorization tokens via Fabric policy
+- Chrome 39+ for Android
+- Chrome 39+ for Desktop
+- Firefox 41+ for Android
+- Firefox 42+ for Desktop
+- Edge for Windows 10+
+- Safari 9+ for macOS 10.11+
+- Safari for iPadOS 13+
+- Safari for iOS 17.1+

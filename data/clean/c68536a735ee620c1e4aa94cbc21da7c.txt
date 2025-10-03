@@ -1,0 +1,18 @@
+URL: https://docs.eluv.io/docs/content/livestreaming/
+
+Live Streaming
+The Content Fabric supports live streaming using MPEG-TS, RTMP, and SRT (listener mode) sources (as well as experimentally HLS sources), which covers all commonly used live encoders, in both the professional and consumer categories.
+Live streams are available to global audiences and have the same quality and access control features as video on demand (including adaptive bitrate, DRM, policy-based access, …)
+This section is a step by step guide for setting up a live stream.
+Overview
+A live stream is represented by a content object, much like video-on-demand. At a glance, the process of setting up a live stream follows these steps:
+-
+Acquire a live stream URL (MPEG-TS, RTMP, SRT) from the pool allocated to your tenancy
+-
+Create a content object representing the live stream and configure it (set its streaming type, URL, and optional quality and DRM parameters).
+-
+Apply the configuration (requires the source stream to be active)
+-
+Create a live streaming session and start streaming!
+These steps can be accomplished through API calls, the Fabric Browser “Livestream Manager” app or the elv-live-js
+command-line tool.

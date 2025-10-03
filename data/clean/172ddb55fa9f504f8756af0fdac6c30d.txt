@@ -1,0 +1,7 @@
+URL: https://docs.eluv.io/docs/access-control/advanced/
+
+Advanced Access Control
+Access Policies
+Authorization policies provide a flexible means to implement business rules that control access to content objects in the content fabric. The policy language offers a powerful expression syntax that can combine user data, content metadata and API call information in order to allow or deny access to a given resource.
+Access control policy overview:
+Commonly used access control policies (YAML):

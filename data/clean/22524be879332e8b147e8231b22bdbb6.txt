@@ -1,0 +1,5 @@
+URL: https://docs.eluv.io/providers/set-up/
+
+Setup
+Setting up and maintaining the Content Fabric involves many components working in tandem. The following documentation describes each of the major components, their setup, and operation.
+Setting up and maintaining the Content Fabric involves many components working in tandem. The following documentation describes each of the major components, their setup, and operation.

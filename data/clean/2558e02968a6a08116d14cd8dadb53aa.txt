@@ -1,0 +1,4 @@
+URL: https://docs.eluv.io/
+
+Official guidelines for media owners and managers. Explore detailed recommendations and best practices on how to ingest, build and deploy media properties.
+Comprehensive specifications for Node Providers and Validators. Everything from network architecture, server requirements and maintenance to run your own media operations.

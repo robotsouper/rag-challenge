@@ -1,0 +1,35 @@
+URL: https://eluv.io/video-intelligence/ai-search
+
+Learn about the latest release Bangkok in this comprehensive white paper covering the advances in full stack streaming, live broadcast distribution, and our inline video intelligence.
+Automatically Generate Personalized Highlights and Compositions with AI Search, Summarization, Clipping & Sharing, with No File copies or Egress
+With the AI Content Search & Management and Eluvio Video Intelligence Editor apps, Content Fabric users can take advantage of the comprehensive AI Content Understanding features built into the fabric. The Fabric AI Content Tagging service provides one shot or continuous frame and segment level tagging of Fabric content, and now includes new generative AI models, as well as six other models - celebrity/face detection, automatic speech to text, logo recognition, OCR, activity detection and shot boundary detection. Tags are recorded in the metadata of Content Objects (in place), aggregated by shot, indexed by Fabric Search and are directly usable in the Fabric’s dynamic streaming pipeline - to create clips, insert content/ads, create highlights etc.
+Unlike other AI content tagging workflows, no content or metadata ever has to move avoiding egress charges and forklift content transfers, and the AI metadata is directly and dynamically actionable. The ground truth for the logo and celebrity models can be continuously extended for custom identification of players, actors, brands, etc. without retraining.
+The latest Fabric search service provides fast re-crawl across content object metadata, including frame and video level tags (both AI and 3rd party provided), and includes enhanced text-based and semantic search capabilities.
+AI Tagging and Search together create a powerful pipeline that enables this second generation AI Content Search & Management app. Users can search across their Content libraries to retrieve relevant clips matching semantic, text, and category based queries. The Fabric returns relevant clips automatically that are built dynamically and just-in-time in playout. This pipeline avoids the time and cost of manually identifying, cutting, and storing clips or highlights. The new UX includes shareable links for copy-paste streaming or download of the clip, and side panels for viewing the relevant tags and semantic descriptions of each content and is fully embeddable in any applications via its APIs.
+Content Fabric Application Suite
+Key Features
+- New Generative Image Transform (GIT) model for semantic tagging of individual frames
+- New Large Multimodal model for semantic summarization by shot, clip, and whole video
+- Fully integrated in Tagger service for one time and continuous tagging of video frames and segments and audio transcription
+- Adds to celebrity/face recognition, automatic speech to text, logo recognition, OCR, activity detection and shot boundary detection
+- Speech to Text now supports all major EU languages
+- All tags are frame accurate and time coded, and stored in the corresponding content object as JSON metadata
+- Tags are metadata to drive any dynamic representation from the Fabric - clips, content/ad insertions, highlights
+- Tags are viewable and downloadable on demand
+- Tags are automatically aggregated by shot for further indexing
+- All in place - no media or metadata has to move
+- Provides fast re-crawl and instant update across content object metadata (<3 seconds for typical indices)
+- New state-of-the-art vector embedding algorithm supports high accuracy semantic and keyword queries
+- New enhanced ranking and retrieval yields best matches in top 5 results
+- Indexes any content object metadata such as 3rd party provided data feeds and AI tags published to the object
+- API for searching across all or subset of tags by model
+- Fabric fine-grained permissions restricts search results to authorized entities
+- New UX for internal curators, partners and end users to search across content libraries and retrieve relevant clips and images matching semantic, text, and category based queries
+- Now generates Summaries, Topics, Key Frames using Large Multi-Modal AI models in Fabric
+- New multi modal search by Keyword, Prompt, or Image
+- Playable/downloadable links are built dynamically and just-in-time from the full length source for extreme savings $$
+- Eliminates manually identifying, cutting and storing clips or highlights
+- New shareable links for copy-paste streaming or download
+- New side panels display relevant tags, semantic descriptions
+- Fully integrates with Video Editor to open and edit clip start/end points on demand (if permissioned) - Q4 2024
+- Embeddable APIs for integration in any app

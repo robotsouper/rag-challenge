@@ -1,0 +1,7 @@
+URL: https://eluv.io/content-fabric
+
+Read a summary of the Content Fabric technology or dive into the comprehensive protocol whitepaper.
+Just-in-Time, Realtime, Eco-Friendly, Scalable
+The Content Fabric software provides real-time video, low latency serving, and efficient personalization for any content while dramatically reducing the network bandwidth, storage, and compute requirements as compared to traditional streaming and content distribution systems through its novel compositional and just-in-time protocol.
+Built on a trustless security model and as an open source Ethereum blockchain, it provides a unique end-to-end content encryption system that combines the best of tamper proof storage and verification of your content, on chain authorization to sell and monetize, and an eco-friendly blockchain consensus. The digital content itself, not just the token is owned and authorized on the blockchain so your digital assets are exclusive to you.
+The protocol was created by a team of innovative technologists specializing in scalable content distribution, real time video, trust-less security, and blockchain ownership, the same team that created Aspera FASP. Universal and infinitely scalable, it is designed to unlock the value of Content.

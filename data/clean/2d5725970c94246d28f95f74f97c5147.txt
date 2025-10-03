@@ -1,0 +1,6 @@
+URL: https://docs.eluv.io/docs/content/search/
+
+Search
+Built-in Content “Representations”
+One of the key features of the Content Fabric is the ability to create just-in-time representations of content. Video playout is one example - the media source is stored in a given format, and all the adaptive bit rate representations are created just-in-time as requested by a player.
+Other examples are image processing (resizing, change of format), bulk file download (just-in-time creation of a zip file containing the files), media download (just-in-time creation of an mp4 file at a required resolution), search, and more.

@@ -1,0 +1,28 @@
+URL: https://docs.eluv.io/docs/advanced/network-info/
+
+Network Info
+Main Network
+Fabric Browser: [https://core.v3.contentfabric.io](https://core.v3.contentfabric.io)
+Blockchain: Ethereum EVM compatible
+- Network ID:
+955305
+- Main coin:
+ELV305
+- Consensus: PoA
+Bootstrap URL: [https://main.net955305.contentfabric.io/config](https://main.net955305.contentfabric.io/config)
+Default Content Space: ispc2RUoRe9eR2v33HARQUVSp1rYXzw1
+(hex: 0x6612d94a31fab146b4c7ace60ddf3a1e5e40e500
+)
+Default KMS: ikms42f2YMiWdwmPB8Ts34vKm24Su9LJ
+Dev / Demo Network
+Blockchain: Ethereum EVM compatible
+- Network ID:
+955210
+- Main coin:
+ELV210
+- Consensus: PoA
+Bootstrap URL: [https://demov3.net955210.contentfabric.io/config](https://demov3.net955210.contentfabric.io/config)
+Default Content Space: ispc3ANoVSzNA3P6t7abLR69ho5YPPZU
+(hex: 0x9b29360efb1169c801bbcbe8e50d0664dcbc78d3
+)
+Default KMS: ikms27hsDr6QtmWnJKVFkNzroSGEgjjq

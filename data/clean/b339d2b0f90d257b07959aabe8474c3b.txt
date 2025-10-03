@@ -1,0 +1,4 @@
+URL: https://docs.eluv.io/providers/clients/os-notes/
+
+The Mac and Linux elv binaries are self contained and should not require any additional libraries to operate. The following notes detail platform specific guidance.
+elv

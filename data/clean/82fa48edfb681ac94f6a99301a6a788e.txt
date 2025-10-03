@@ -1,0 +1,5 @@
+URL: https://docs.eluv.io/docs/media-wallet/
+
+Media Wallet
+An embeddable crypto wallet and content presentation app for buying, selling and collecting NFTs on the Eluvio Content Fabric.
+An embeddable crypto wallet and content presentation app for buying, selling and collecting NFTs on the Eluvio Content Fabric.

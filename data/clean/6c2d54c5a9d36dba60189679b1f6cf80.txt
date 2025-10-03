@@ -1,0 +1,22 @@
+URL: https://docs.eluv.io/docs/content/search/files-download/
+
+Files Download
+/rep/files_download
+The files download ‘rep’ creates a just-in-time zip file containing one or more files, as specified in the API request.
+API
+To initiate a files download request, use the Content Fabric /rep/files_download
+API for a given content object.
+Example request:
+POST /q/hq__DvHZN52C6bj8KY1xj3Cw4KqbVjXQJiNimsa6LcQUfyt8YcVPpx9LaYyma7USQnLR7KFV4WtY3G/rep/files/download
+Request body:
+{
+"files_list": [
+{
+"source":
+{
+"/":"/qfab/hq__DvHZN52C6bj8KY1xj3Cw4KqbVjXQJiNimsa6LcQUfyt8YcVPpx9LaYyma7USQnLR7KFV4WtY3G/meta/assets/main_poster.tiff"
+},
+"target":"Downloads/Assets/Posters/main_poster.tiff"
+}
+]
+}

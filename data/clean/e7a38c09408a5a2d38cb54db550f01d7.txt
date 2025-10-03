@@ -1,0 +1,3 @@
+URL: https://docs.eluv.io/docs/guides/media-ingest/
+
+Basic concepts and detailed guidelines on how to ingest, manage and organize media content in your Fabric tenancy.

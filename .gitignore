@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Logs
+.logs/
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]

@@ -1,0 +1,10 @@
+URL: https://eluv.io/av-core/core-utilities
+
+Learn about the latest release Bangkok in this comprehensive white paper covering the advances in full stack streaming, live broadcast distribution, and our inline video intelligence.
+Core Utilities
+Eluvio Content Fabric Bangkok Release - Summer 2025
+Eluvio Content Fabric Casablanca Release
+Learn about the Casablanca generation including advanced features in the core, apps, and tools.
+Review the Core Audio/Video Streaming and Reporting Features
+Download this detailed product pdf covering the streaming and reporting features of the platform.
+Content Fabric Core Utilities

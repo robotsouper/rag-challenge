@@ -1,0 +1,12 @@
+URL: https://docs.eluv.io/providers/fabric-setup/upgrades/
+
+Eluvio Documentation
+Documentation
+Node Providers
+Try The Fabric
+Node Providers
+Setup
+Fabric Node Setup
+Upgrades
+Upgrades
+TBD

@@ -1,0 +1,11 @@
+URL: https://docs.eluv.io/docs/eluvio-live/tv-apps/
+
+TV Apps
+The Apple TV, Chromecast, Android TV, Fire TV, and related “Eluvio Wallet” native/OTT applications have a limited list of supported tenants and a configurable sort order.
+Don’t be surprised when your content doesn’t appear there by default, it needs to be manually added by an Eluvio representative. Please contact us to get this updated.
+The application configuration is publically available at the toplevel Eluvio Live objects.
+- prod/main:
+iq__suqRJUt2vmXsyiWS5ZaSGwtFU9R
+- demov3:
+iq__2gkNh8CCZqFFnoRpEUmz7P3PaBQG
+There are two categories of items – the eligible tenants and the sort order of NFTs inside a tenant.

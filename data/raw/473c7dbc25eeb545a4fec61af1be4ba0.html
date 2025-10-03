@@ -1,0 +1,596 @@
+<!DOCTYPE html><html itemscope="" itemtype="http://schema.org/WebPage" lang="en" class="no-js"><head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+
+
+<link rel="shortcut icon" href="/favicons/favicon.ico">
+<link rel="apple-touch-icon" href="/favicons/apple-touch-icon-180x180.png" sizes="180x180">
+<link rel="icon" type="image/png" href="/favicons/favicon-16x16.png" sizes="16x16">
+<link rel="icon" type="image/png" href="/favicons/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicons/android-36x36.png" sizes="36x36">
+<link rel="icon" type="image/png" href="/favicons/android-48x48.png" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicons/android-72x72.png" sizes="72x72">
+<link rel="icon" type="image/png" href="/favicons/android-96x96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="/favicons/android-144x144.png" sizes="144x144">
+<link rel="icon" type="image/png" href="/favicons/android-192x192.png" sizes="192x192">
+
+<title>Getting Started | Eluvio Documentation</title>
+<meta name="description" content="Prerequisites You will need the following installed:
+git (type git --version to check if it is installed)node.js (at least version 14.x - type node -v to check version)You will also need a Content Fabric Private Key - please check with the Eluvio rep who set up your tenancy.
+Fabric Browser Open your Fabric Browser page with one of the following links:
+If you have been set up on our demo network, go to: https://core.">
+<meta property="og:url" content="https://docs.eluv.io/docs/guides/media-ingest/get-started/">
+  <meta property="og:site_name" content="Eluvio Documentation">
+  <meta property="og:title" content="Getting Started">
+  <meta property="og:description" content="Prerequisites You will need the following installed:
+git (type git --version to check if it is installed)node.js (at least version 14.x - type node -v to check version)You will also need a Content Fabric Private Key - please check with the Eluvio rep who set up your tenancy.
+Fabric Browser Open your Fabric Browser page with one of the following links:
+If you have been set up on our demo network, go to: https://core.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="public">
+
+  <meta itemprop="name" content="Getting Started">
+  <meta itemprop="description" content="Prerequisites You will need the following installed:
+git (type git --version to check if it is installed)node.js (at least version 14.x - type node -v to check version)You will also need a Content Fabric Private Key - please check with the Eluvio rep who set up your tenancy.
+Fabric Browser Open your Fabric Browser page with one of the following links:
+If you have been set up on our demo network, go to: https://core.">
+  <meta itemprop="wordCount" content="1384">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Getting Started">
+  <meta name="twitter:description" content="Prerequisites You will need the following installed:
+git (type git --version to check if it is installed)node.js (at least version 14.x - type node -v to check version)You will also need a Content Fabric Private Key - please check with the Eluvio rep who set up your tenancy.
+Fabric Browser Open your Fabric Browser page with one of the following links:
+If you have been set up on our demo network, go to: https://core.">
+<link rel="preload" href="/scss/main.min.b148fe0a80b84a1c23f776f59d0e0b81879e8daf1750a25e5a25642da1dd5f0f.css" as="style"><link href="/scss/main.min.b148fe0a80b84a1c23f776f59d0e0b81879e8daf1750a25e5a25642da1dd5f0f.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3.6.0" integrity="sha512-AyDFDkYyALC5qoao077IqAOV7UC4oKCBTp+mJfjIt306AIRoBxoEZYDo0kAx/R7RbT+3EYEky1po/F1w1eQt7g==" crossorigin="anonymous">
+
+  </head>
+  <body class="td-page light-theme">
+    <header>
+      <nav class="td-navbar navbar-dark js-navbar-scroll">
+
+  <div class="navbar-wrapper">
+    <a class="navbar-brand" href="/"><span class="navbar-brand__logo navbar-logo">
+        <svg width="153" height="153" viewBox="0 0 153 153" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M76.4134 149.741C35.754 149.741 2.79297 116.78 2.79297 76.1205C2.79297 35.461 35.754 2.5 76.4134 2.5C117.073 2.5 150.034 35.461 150.034 76.1205C150.034 116.78 117.073 149.741 76.4134 149.741Z" stroke="#9B51E0" stroke-width="5"></path>
+  <path id="path-1" d="M54.2559 42.7979H102.1V50.5618H63.4754V72.5913H99.4798V80.3552H63.4754V104.326H102.391V112.09H54.2559V42.7979Z" style="fill: black;"></path>
+  <path id="path-2" d="M116.544 113.045C119.048 113.045 121.077 111.016 121.077 108.513C121.077 106.009 119.048 103.98 116.544 103.98C114.041 103.98 112.012 106.009 112.012 108.513C112.012 111.016 114.041 113.045 116.544 113.045Z" style="fill: black;"></path>
+</svg>
+<script>
+  const path1 = document.getElementById('path-1');
+  const path2 = document.getElementById('path-2');
+</script>
+      </span><span class="navbar-brand__name">Eluvio Documentation</span></a>
+    <div class="navbar-nav">
+      <div class="nav-item">
+        <a class="nav-link active" href="/docs/"><span>Documentation</span></a>
+        </div>
+      <div class="nav-item">
+        <a class="nav-link" href="/providers/"><span>Node Providers</span></a>
+        </div>
+      </div>
+  </div>
+  <div class="header__register-button">
+      <div class="toggle-theme-button">
+        <div class="js-toggle-wrapper">
+    <div class="js-toggle">
+        <div class="js-toggle-track">
+            <div class="js-toggle-track-check">
+                <img src="data:image/png;base64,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" role="presentation" style="pointer-events: none;" width="16" height="16">
+            </div>
+            <div class="js-toggle-track-x">
+                <img src="data:image/png;base64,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" role="presentation" style="pointer-events: none;" width="16" height="16">
+            </div>
+        </div>
+        <div class="js-toggle-thumb"></div>
+        <input class="js-toggle-screenreader-only" type="checkbox" aria-label="Switch between Dark and Light mode">
+    </div>
+</div>
+
+<style>
+    
+    .js-toggle-wrapper {
+        display: table;
+        margin: 0;
+    }
+    
+    .js-toggle {
+        touch-action: pan-x;
+        display: inline-block;
+        position: relative;
+        cursor: pointer;
+        background-color: transparent;
+        border: 0;
+        padding: 0;
+        -webkit-touch-callout: none;
+        user-select: none;
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        -webkit-tap-highlight-color: transparent;
+      }
+      
+      .js-toggle-screenreader-only {
+        border: 0;
+        clip: rect(0 0 0 0);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+      }
+      
+      .js-toggle-track {
+        width: 50px;
+        height: 24px;
+        padding: 0;
+        border-radius: 30px;
+        transition: all 0.2s ease;
+      }
+      
+      .js-toggle-track-check {
+        position: absolute;
+        width: 17px;
+        height: 17px;
+        left: 5px;
+        top: 0px;
+        bottom: 0px;
+        margin-top: auto;
+        margin-bottom: auto;
+        line-height: 0;
+        opacity: 0;
+        transition: opacity 0.25s ease;
+      }
+      
+      .js-toggle--checked .js-toggle-track-check {
+        opacity: 1;
+        transition: opacity 0.25s ease;
+      }
+      
+      .js-toggle-track-x {
+        position: absolute;
+        width: 17px;
+        height: 17px;
+        right: 5px;
+        top: 0px;
+        bottom: 0px;
+        margin-top: auto;
+        margin-bottom: auto;
+        line-height: 0;
+        opacity: 1;
+        transition: opacity 0.25s ease;
+      }
+      
+      .js-toggle--checked .js-toggle-track-x {
+        opacity: 0;
+      }
+      
+      .js-toggle-thumb {
+        position: absolute;
+        top: 1px;
+        left: 1px;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+         
+        box-sizing: border-box;
+        transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1) 0ms;
+        transform: translateX(0);
+      }
+      
+      .js-toggle--checked .js-toggle-thumb {
+        transform: translateX(26px);
+      }
+      
+       
+    </style>
+
+<script>
+    const body = document.body;
+    const nav = document.getElementsByTagName('nav')[0];
+    const switcher = document.getElementsByClassName('js-toggle')[0];
+    body.classList.add('light-theme');
+    path1.style.fill = "black";
+    path2.style.fill = "black";
+    
+    switcher.addEventListener("click", function() {
+        this.classList.toggle('js-toggle--checked');
+        this.classList.add('js-toggle--focus');
+
+        if (this.classList.contains('js-toggle--checked')) {
+            body.classList.remove('light-theme');
+            body.classList.add('dark-theme');
+            path1.style.fill = "white"
+            path2.style.fill = "white"
+            localStorage.setItem('darkMode', 'true');
+        } else {
+            body.classList.remove('dark-theme');
+            body.classList.add('light-theme');
+            path1.style.fill = "black"
+            path2.style.fill = "black"
+            setTimeout(function() {
+                localStorage.removeItem('darkMode');
+            }, 100);
+        }
+    })
+
+    if (localStorage.getItem('darkMode')) {
+        body.classList.remove('light-theme');
+        switcher.classList.add('js-toggle--checked');
+        body.classList.add('dark-theme');
+        path1.style.fill = "white"
+        path2.style.fill = "white"
+    }
+</script>
+      </div>
+      <a href="https://eluv.io/register">Try The Fabric</a>
+  </div>
+    
+  
+
+</nav>
+    </header>
+    <div class="container-fluid td-outer">
+      <div class="td-main">
+        <div class="row flex-xl-nowrap">
+          <aside class="col-12 col-md-3 col-xl-2 td-sidebar d-print-none">
+            <div id="td-sidebar-menu" class="td-sidebar__inner">
+  <form class="td-sidebar__search d-flex align-items-center">
+    <div class="td-search">
+  <div class="td-search--algolia" id="docsearch-0"><button type="button" class="DocSearch DocSearch-Button" aria-label="Search"><span class="DocSearch-Button-Container"><svg width="20" height="20" class="DocSearch-Search-Icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M14.386 14.386l4.0877 4.0877-4.0877-4.0877c-2.9418 2.9419-7.7115 2.9419-10.6533 0-2.9419-2.9418-2.9419-7.7115 0-10.6533 2.9418-2.9419 7.7115-2.9419 10.6533 0 2.9419 2.9418 2.9419 7.7115 0 10.6533z" stroke="currentColor" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="DocSearch-Button-Placeholder">Search</span></span><span class="DocSearch-Button-Keys"><kbd class="DocSearch-Button-Key"><svg width="15" height="15" class="DocSearch-Control-Key-Icon"><path d="M4.505 4.496h2M5.505 5.496v5M8.216 4.496l.055 5.993M10 7.5c.333.333.5.667.5 1v2M12.326 4.5v5.996M8.384 4.496c1.674 0 2.116 0 2.116 1.5s-.442 1.5-2.116 1.5M3.205 9.303c-.09.448-.277 1.21-1.241 1.203C1 10.5.5 9.513.5 8V7c0-1.57.5-2.5 1.464-2.494.964.006 1.134.598 1.24 1.342M12.553 10.5h1.953" stroke-width="1.2" stroke="currentColor" fill="none" stroke-linecap="square"></path></svg></kbd><kbd class="DocSearch-Button-Key">K</kbd></span></button></div>
+</div>
+    <button class="btn btn-link td-sidebar__toggle d-md-none p-0 ms-3 fas fa-bars" type="button" data-bs-toggle="collapse" data-bs-target="#td-section-nav" aria-controls="td-section-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    </button>
+  </form>
+  <nav class="td-sidebar-nav collapse" id="td-section-nav">
+    
+    <ul class="td-sidebar-nav__section pe-md-3 ul-0">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-docs-li">
+  <a href="/docs/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section tree-root" id="m-docs"><span class="">Documentation</span></a>
+  <ul class="ul-1">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-docsgetting-started-li">
+  <a href="/docs/getting-started/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsgetting-started"><span class="">Getting Started</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsgetting-startedconcepts-li">
+  <a href="/docs/getting-started/concepts/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsgetting-startedconcepts"><span class="">Content Fabric Concepts</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsgetting-startedcore-apps-li">
+  <a href="/docs/getting-started/core-apps/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsgetting-startedcore-apps"><span class="">Core Apps &amp; Tools</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsgetting-startedtenancy-access-li">
+  <a href="/docs/getting-started/tenancy-access/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsgetting-startedtenancy-access"><span class="">Accessing a Tenancy</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsgetting-startedresources-li">
+  <a href="/docs/getting-started/resources/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsgetting-startedresources"><span class="">Resources</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-docscontent-li">
+  <a href="/docs/content/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docscontent"><span class="">Content Management</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentbasic-ingest-li">
+  <a href="/docs/content/basic-ingest/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentbasic-ingest"><span class="">Basic Ingest</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentbasic-playout-li">
+  <a href="/docs/content/basic-playout/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentbasic-playout"><span class="">Basic Playout</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontenteluvio-client-li">
+  <a href="/docs/content/eluvio-client/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontenteluvio-client"><span class="">Eluvio JS Client</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child collapse" id="m-docscontentlivestreaming-li">
+  <a href="/docs/content/livestreaming/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docscontentlivestreaming"><span class="">Live Streaming</span></a>
+  <ul class="ul-3 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentlivestreamingrequirements-li">
+  <a href="/docs/content/livestreaming/requirements/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentlivestreamingrequirements"><span class="">Requirements</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentlivestreamingcreate-manager-li">
+  <a href="/docs/content/livestreaming/create-manager/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentlivestreamingcreate-manager"><span class="">Create - Livestream Manager</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentlivestreamingcreate-cli-li">
+  <a href="/docs/content/livestreaming/create-cli/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentlivestreamingcreate-cli"><span class="">Create - Command Line</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentlivestreamingmanage-li">
+  <a href="/docs/content/livestreaming/manage/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentlivestreamingmanage"><span class="">Management</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentorganize-li">
+  <a href="/docs/content/organize/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentorganize"><span class="">Organizing Content</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentai-ml-tagger-li">
+  <a href="/docs/content/ai-ml-tagger/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentai-ml-tagger"><span class="">AI/ML Tagging</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child collapse" id="m-docscontentsearch-li">
+  <a href="/docs/content/search/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docscontentsearch"><span class="">Search</span></a>
+  <ul class="ul-3 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentsearchindex-li">
+  <a href="/docs/content/search/index/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentsearchindex"><span class="">Search Index</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentsearchapi-li">
+  <a href="/docs/content/search/api/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentsearchapi"><span class="">Search API</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentsearchfiles-download-li">
+  <a href="/docs/content/search/files-download/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentsearchfiles-download"><span class="">Files Download</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentreporting-li">
+  <a href="/docs/content/reporting/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentreporting"><span class="">Reporting</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docscontentqos-li">
+  <a href="/docs/content/qos/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docscontentqos"><span class="">Quality of Service Monitoring</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-publiccontenteluvio-o-api-reference-li">
+  <a href="/public/content/eluvio-o-api-reference/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-publiccontenteluvio-o-api-reference"><span class=""></span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-docsaccess-control-li">
+  <a href="/docs/access-control/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsaccess-control"><span class="">Access Control</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsaccess-controlbasics-li">
+  <a href="/docs/access-control/basics/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsaccess-controlbasics"><span class="">Access Control Basics</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsaccess-controlnew-user-li">
+  <a href="/docs/access-control/new-user/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsaccess-controlnew-user"><span class="">Creating a New User</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsaccess-controlmanage-li">
+  <a href="/docs/access-control/manage/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsaccess-controlmanage"><span class="">Managing Access Groups</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsaccess-controltokens-li">
+  <a href="/docs/access-control/tokens/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsaccess-controltokens"><span class="">Token-Based Access Control</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsaccess-controlpermissions-li">
+  <a href="/docs/access-control/permissions/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsaccess-controlpermissions"><span class="">Permissions App</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsaccess-controladvanced-li">
+  <a href="/docs/access-control/advanced/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsaccess-controladvanced"><span class="">Advanced Access Control</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-docseluvio-live-li">
+  <a href="/docs/eluvio-live/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docseluvio-live"><span class="">Eluvio Live</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docseluvio-livenfts-li">
+  <a href="/docs/eluvio-live/nfts/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docseluvio-livenfts"><span class="">NFTs</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docseluvio-liveadvanced-li">
+  <a href="/docs/eluvio-live/advanced/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docseluvio-liveadvanced"><span class="">Advanced NFT Operations</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docseluvio-livemarketplace-li">
+  <a href="/docs/eluvio-live/marketplace/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docseluvio-livemarketplace"><span class="">NFT Marketplaces</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docseluvio-livemarketplace-configuration-li">
+  <a href="/docs/eluvio-live/marketplace-configuration/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docseluvio-livemarketplace-configuration"><span class="">NFT Marketplace Configuration</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docseluvio-liveevents-li">
+  <a href="/docs/eluvio-live/events/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docseluvio-liveevents"><span class="">Event Sites</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docseluvio-livetv-apps-li">
+  <a href="/docs/eluvio-live/tv-apps/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docseluvio-livetv-apps"><span class="">TV Apps</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-docsmedia-wallet-li">
+  <a href="/docs/media-wallet/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsmedia-wallet"><span class="">Media Wallet</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsmedia-walletintro-li">
+  <a href="/docs/media-wallet/intro/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsmedia-walletintro"><span class="">Developer Intro</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsmedia-walletintegration-li">
+  <a href="/docs/media-wallet/integration/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsmedia-walletintegration"><span class="">Retailer Integration</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-docsadvanced-li">
+  <a href="/docs/advanced/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsadvanced"><span class="">Advanced</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsadvancednetwork-info-li">
+  <a href="/docs/advanced/network-info/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsadvancednetwork-info"><span class="">Network Info</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsadvancedingest-li">
+  <a href="/docs/advanced/ingest/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsadvancedingest"><span class="">Advanced Ingest</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsadvancedplayout-li">
+  <a href="/docs/advanced/playout/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsadvancedplayout"><span class="">Advanced Playout</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsadvancedlive-li">
+  <a href="/docs/advanced/live/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsadvancedlive"><span class="">Live Streaming</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child collapse" id="m-docsadvancedmiscellaneous-li">
+  <a href="/docs/advanced/miscellaneous/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsadvancedmiscellaneous"><span class="">Miscellaneous</span></a>
+</li>
+  </ul>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-docsguides-li">
+  <a href="/docs/guides/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsguides"><span class="">Guides</span></a>
+  <ul class="ul-2 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-docsguidesmedia-ingest-li">
+  <a href="/docs/guides/media-ingest/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsguidesmedia-ingest"><span class="">Ingesting Media</span></a>
+  <ul class="ul-3 foldable">
+    <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsguidesmedia-ingestbasic-concepts-li">
+  <a href="/docs/guides/media-ingest/basic-concepts/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestbasic-concepts"><span class="">Basic Concepts</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id="m-docsguidesmedia-ingestget-started-li">
+  <a href="/docs/guides/media-ingest/get-started/" class="align-left ps-0 active td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestget-started"><span class="td-sidebar-nav-active-item">Getting Started</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsguidesmedia-ingestadvanced-li">
+  <a href="/docs/guides/media-ingest/advanced/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestadvanced"><span class="">Advanced Topics</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsguidesmedia-ingestworkflow-examples-li">
+  <a href="/docs/guides/media-ingest/workflow-examples/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestworkflow-examples"><span class="">Workflow Examples</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsguidesmedia-ingestelv-utils-jsutilities-li">
+  <a href="/docs/guides/media-ingest/elv-utils-js/utilities/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestelv-utils-jsutilities"><span class="">elv-utils-js: Utilities</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsguidesmedia-ingestelv-utils-jsexample-files-li">
+  <a href="/docs/guides/media-ingest/elv-utils-js/example-files/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestelv-utils-jsexample-files"><span class="">elv-utils-js: Example Files</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsguidesmedia-ingestlanguage-codes-li">
+  <a href="/docs/guides/media-ingest/language-codes/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsguidesmedia-ingestlanguage-codes"><span class="">Reference: Language Codes and Labels</span></a>
+</li>
+  </ul>
+</li>
+  </ul>
+</li>
+  </ul>
+</li>
+    </ul>
+  </nav>
+</div>
+
+          </aside>
+          <aside class="d-none d-xl-block col-xl-2 td-sidebar-toc d-print-none">
+            <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
+
+</div>
+
+            <div class="td-toc">
+        <nav id="TableOfContents">
+  <ul>
+    <li><a href="#prerequisites">Prerequisites</a></li>
+    <li><a href="#fabric-browser">Fabric Browser</a></li>
+    <li><a href="#private-keys">Private Keys</a></li>
+    <li><a href="#elv-utils-js"><code>elv-utils-js</code></a></li>
+    <li><a href="#fabric-configuration-url">Fabric Configuration URL</a></li>
+    <li><a href="#set-environment-variables">Set Environment Variables</a></li>
+    <li><a href="#content-type-and-library-ids">Content Type and Library IDs</a></li>
+    <li><a href="#content-admins-access-group">Content Admins Access Group</a></li>
+    <li><a href="#first-ingest">First Ingest</a></li>
+  </ul>
+</nav>
+      </div>
+    
+            
+
+          </aside>
+          <main class="col-12 col-md-9 col-xl-8 ps-md-5" role="main">
+            
+  
+
+            <nav aria-label="breadcrumb" class="td-breadcrumbs">
+  <ol class="breadcrumb">
+  <li class="breadcrumb-item">
+    <a href="/docs/">Documentation</a></li>
+  <li class="breadcrumb-item">
+    <a href="/docs/guides/">Guides</a></li>
+  <li class="breadcrumb-item">
+    <a href="/docs/guides/media-ingest/">Ingesting Media</a></li>
+  <li class="breadcrumb-item active" aria-current="page">
+    Getting Started</li>
+  </ol>
+</nav>
+            
+<div class="td-content">
+	<h1>Getting Started</h1>
+	
+	<header class="article-meta">
+		
+</header>
+	<h2 id="prerequisites">Prerequisites</h2>
+<p style="margin-block-start: 1em; font-size: 11pt">You will need the following installed:</p><ul style="font-size: 11pt"><li><a href="https://git-scm.com/book/en/v2/Getting-Started-Installing-Git">git</a> (type <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">git --version</span> to check if it is installed)</li><li><a href="https://nodejs.org/en/download/">node.js</a> (at least version 14.x - type <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">node -v</span> to check version)</li></ul><p style="margin-block-start: 1em; font-size: 11pt">You will also need a Content Fabric Private Key - please check with the Eluvio rep who set up your tenancy.</p>
+<h2 id="fabric-browser">Fabric Browser</h2>
+<p>Open your Fabric Browser page with one of the following links:</p>
+<p style="margin-block-start: 1em; font-size: 11pt">If you have been set up on our <span style="font-weight: bold">demo</span> network, go to: <a href="https://core.demov3.contentfabric.io/#/apps/Eluvio%20Fabric%20Browser/#/">https://core.demov3.contentfabric.io/#/apps/Eluvio%20Fabric%20Browser/#/</a></p><p style="margin-block-start: 1em; font-size: 11pt">If you have been set up on our <span style="font-weight: bold">production</span> network, go to: <a href="https://contentfabric.io/apps/Eluvio%20Fabric%20Browser/#/">https://contentfabric.io/apps/Eluvio%20Fabric%20Browser/#/</a></p>
+<h2 id="private-keys">Private Keys</h2>
+<p>Find and store your Private Key in a safe place</p>
+<ul style="font-size: 11pt"><li>Enter the password you chose when first setting up your account</li><li>Click on the <span style="font-weight: bold">ELUV.IO</span> logo at top left</li><li>Click on <span style="font-weight: bold">Profile</span></li><li>Click on the key icon in the middle of the page to reveal your keys</li><li>Double-click on the item marked <span style="font-weight: bold;font-style: italic">Private:</span> and copy it<div display="inline-block" style="text-align: center"><img src="/img/Ingest_guide_private_key.png?height=62.475243506493506pt&amp;width=198.375pt" style="display: inline-block; height: 62.475243506493506pt; width: 198.375pt; margin-bottom: 9pt; margin-left: 9pt; margin-right: 9pt; margin-top: 9pt"></div></li><li><span style="font-weight: bold">IMPORTANT:</span> Save in a safe place (a permanent file). Do not share this key. The Content Fabric is designed to be trustless - <span style="font-weight: bold;color: #f92672">we do not keep a copy of your key and cannot reset or recover it for you</span>. Until you save a copy of your key somewhere it only exists in your browser's local storage, which can get erased if you choose to wipe your browser history.</li></ul>
+<h2 id="elv-utils-js"><code>elv-utils-js</code></h2>
+<p>Download and set up <code>elv-utils-js</code></p>
+<ol style="font-size: 11pt"><li>If you do not have them already, install <a href="https://git-scm.com/book/en/v2/Getting-Started-Installing-Git">git</a> and <a href="https://nodejs.org/en/download/">node.js</a><a href="https://nodejs.org/en/download/"> / </a><a href="https://nodejs.org/en/download/">npm</a> <span style="font-style: italic">(recommended minimum version of node.js is 16.x)</span></li><p style="margin-block-start: 1em; font-size: 11pt"></p><li>Navigate to the directory where you would like to install <span style="font-weight: bold">elv-utils-js</span> and run the following commands:</li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">git clone https://github.com/eluv-io/elv-utils-js</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">cd elv-utils-js</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">npm install</pre></div><p style="margin-block-start: 1em; font-size: 11pt"><span style="font-style: italic">At this point, you may see some warnings about package vulnerabilities. As you will only be running local command line scripts (rather than starting a web server that accepts input from the outside world) these are safe to disregard.</span></p></ol>
+<h2 id="fabric-configuration-url">Fabric Configuration URL</h2>
+<p style="margin-block-start: 1em; font-size: 11pt">If you have been set up on the Demo network, the URL is <a href="https://demov3.net955210.contentfabric.io/config">https://demov3.net955210.contentfabric.io/config</a> </p><p style="margin-block-start: 1em; font-size: 11pt">If you have been set up on the Production network, the URL is <a href="https://main.net955305.contentfabric.io/config">https://main.net955305.contentfabric.io/config</a> </p>
+<h2 id="set-environment-variables">Set Environment Variables</h2>
+<p style="margin-block-start: 1em; font-size: 11pt">The <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">elv-utils-js</span> scripts use environment variables to supply certain information. These will need to be set whenever you start a new terminal session.</p><ol style="font-size: 11pt"><li>Set <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">FABRIC_CONFIG_URL</span> to your configuration URL, e.g. for production network this would be:</li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">export FABRIC_CONFIG_URL="https://main.net955305.contentfabric.io/config"</pre></div><p style="margin-block-start: 1em; font-size: 11pt"></p><li>Set <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">PRIVATE_KEY</span> to your Content Fabric private key:</li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">export PRIVATE_KEY=0x... <span style="font-style: italic">(your Content Fabric private key)</span></pre></div><p style="margin-block-start: 1em; font-size: 11pt"></p><li>If your media files are hosted on AWS S3, also set the following environment variables:</li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">export AWS_REGION=    <span style="font-style: italic">(your AWS region)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">export AWS_BUCKET=    <span style="font-style: italic">(your AWS bucket name)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">export AWS_KEY=       <span style="font-style: italic">(your AWS S3 key - should start with "AK")</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">export AWS_SECRET=    <span style="font-style: italic">(your AWS S3 secret)</span></pre></div></ol>
+<h2 id="content-type-and-library-ids">Content Type and Library IDs</h2>
+<p>Look up your Content Type and Library IDs</p>
+<p style="margin-block-start: 1em; font-size: 11pt"><span style="font-style: italic">(Make sure you have </span>set your environment variables<span style="font-style: italic"> first)</span></p><ol style="font-size: 11pt"><li>Change your current directory to <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">elv-utils-js/utilities</span>:</li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">cd elv-utils-js/utilities</pre></div><p style="margin-block-start: 1em; font-size: 11pt"></p><li>Look up your Content Type IDs with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">ListTypes.js</span></li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#listtypesjs">ListTypes.js</a></pre></div><p style="margin-block-start: 1em; font-size: 11pt">Sample output:</p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Get list of content types</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">id                               name                                    </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__3j9xhdqvzkGvzk5cGSBsD4mk12TG dev-tenant - Channel                    </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__3168aeRL4ve6YAE4HX1huEVW6E6T dev-tenant - Eluvio LIVE Drop Event Site</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__MeiZ3F266sx1hk3QvccVsLhQKfp  dev-tenant - Eluvio LIVE Marketplace    </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__bdQBYaURdXCiHZNkH78B56wQ6eJ  dev-tenant - Eluvio LIVE Tenant         </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__4U84NCVvoVH51249dFDobj2ZfZrK dev-tenant - Live Stream                </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__2jh5w9vsnE16P2tbd2xNiazcYsbZ dev-tenant - NFT Collection             </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__3oGYU8DaVfjsu4GiyALzVvnBcYfU dev-tenant - NFT Template               </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__4WQZhWEPmRT8rq5DLSJxBMnRhBAk dev-tenant - Permissions                </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="background-color: #fff2cc;font-size: 8pt;color: #e6db74">iq__8SLzhEyJWiJ41BPezhswG56MUwL</span><span style="background-color: #fff2cc;font-size: 8pt">  dev-tenant - Title       </span><span style="font-size: 8pt">               </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">iq__TSDVBqGVstjJzhYBXuWTKE2AZaw  dev-tenant - Title Collection           </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="background-color: #fff2cc;font-size: 8pt;color: #f92672">iq__2tfLjovW8zMN9Yh6eLmwynX1Cbip</span><span style="background-color: #fff2cc;font-size: 8pt"> dev-tenant - Title Master</span><span style="font-size: 8pt">               </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre></div><p style="margin-block-start: 1em; font-size: 11pt"></p><li>Copy the IDs for the rows that end with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">" - Title"</span> and <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">" - Title Master"</span>. The first is the Content Type ID for your <span style="font-weight: bold;color: #e6db74">Mezzanines</span>,  the second is the Content Type ID for your <span style="font-weight: bold;color: #f92672">Masters</span>.</li><p style="margin-block-start: 1em; font-size: 11pt"></p><li>Look up your Library IDs with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">ListLibraries.js</span></li><p style="margin-block-start: 1em; font-size: 11pt"></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#listlibrariesjs">ListLibraries.js</a> --name</pre></div><p style="margin-block-start: 1em; font-size: 11pt">Sample output:</p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Get list of libraries</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Getting list of libraries...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Found 4 lib(s)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">libraryId                        name                         </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">ilib3MrFBvGaJeL5rCJeMg2KGPZsVecH dev-tenant - Reports         </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">ilib2nLKiR5p2yiGqCNicszxQYyvu9W4 dev-tenant - Properties      </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="background-color: #fff2cc;font-size: 8pt;color: #f92672">ilib3fm7YhNrmYBNsgNwFuUso1CRVFw3</span><span style="background-color: #fff2cc;font-size: 8pt"> dev-tenant - Title Masters   </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="background-color: #fff2cc;font-size: 8pt;color: #e6db74">ilib29dvmbN91uyXRwcMX88CAs8q2zeT</span><span style="background-color: #fff2cc;font-size: 8pt"> dev-tenant - Title Mezzanines</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre></div><p style="margin-block-start: 1em; font-size: 11pt"></p><li>Copy the IDs for the rows that end with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">" - Title Masters"</span> and <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">" - Title Mezzanines"</span>. <span style="font-style: italic">(Note that the order is the reverse of Content Types - the Master library is listed before the Mezzanine library)</span> </li></ol>
+<h2 id="content-admins-access-group">Content Admins Access Group</h2>
+<p>Look up the address of your ‘Content Admins’ Access Group</p>
+<p style="margin-block-start: 1em; font-size: 11pt">Run the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">ListAccessGroups.js</span> script:</p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#listaccessgroupsjs">ListAccessGroups.js</a></pre></div><p style="margin-block-start: 1em; font-size: 11pt">Sample output: <span style="font-style: italic">(you will see your own tenancy name instead of </span><span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">dev-tenant</span><span style="font-style: italic">)</span></p><div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">List access groups visible to the currently configured private key</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">address                                    name                     </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="background-color: #fff2cc;font-size: 8pt">0x8d8780cfa0970a064e247e4a7829f0106b38d7f7</span><span style="font-size: 8pt"> dev-tenant Content Admins</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">0xde9742280f18724d7b6b2d8bc7f3d96b538bc265 dev-tenant Content Users </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">0xce2a975ee73a8091cc7d451ed7c74a1de2739617 dev-tenant Tenant Admins </span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre></div><p style="margin-block-start: 1em; font-size: 11pt">Copy the address for your Content Admins group.</p><p style="margin-block-start: 1em; font-size: 11pt"></p>
+<h2 id="first-ingest">First Ingest</h2>
+<p style="margin-block-start: 1em; font-size: 11pt">To test that everything is configured properly, start with a file that is:</p>
+<ul style="font-size: 11pt">
+   <li>Short (several minutes or less)</li>
+   <li>Local (i.e. not on S3)</li>
+   <li>Simple (1 video stream and 1 audio stream)</li>
+</ul>
+<p style="margin-block-start: 1em; font-size: 11pt">Make sure that the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">FABRIC_CONFIG_URL</span> and <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">PRIVATE_KEY</span> environment variables are set, and that you are in the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">elv-utils-js/utilities</span> directory.</p>
+<p style="margin-block-start: 1em; font-size: 11pt">At this point, you should have the following information collected for copying and pasting into commands:</p>
+<ul style="font-size: 11pt">
+   <li>Content Type and Library ID for <span style="font-weight: bold">Masters</span></li>
+   <li>Content Type and Library ID for <span style="font-weight: bold">Mezzanines</span></li>
+   <li>Address of your <span style="font-weight: bold">Content Admins Group</span></li>
+</ul>
+<p style="margin-block-start: 1em; font-size: 11pt">For example, the values collected from the output samples in the previous section are shown below <span style="font-weight: bold;font-style: italic">(your values will be different!)</span> Note that Library IDs start with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">ilib</span>, Content Type IDs start with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">iq__</span>, and the Access Group address starts with <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">0x</span>:<span style="font-weight: bold;font-style: italic"></span></p>
+<div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">Master content type  <span style="background-color: #fff2cc;color: #f92672">iq__2tfLjovW8zMN9Yh6eLmwynX1Cbip</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">Master library       <span style="background-color: #fff2cc;color: #f92672">ilib3fm7YhNrmYBNsgNwFuUso1CRVFw3</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">Mez content type     <span style="background-color: #fff2cc;color: #e6db74">iq__8SLzhEyJWiJ41BPezhswG56MUwL</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">Mez library          <span style="background-color: #fff2cc;color: #e6db74">ilib29dvmbN91uyXRwcMX88CAs8q2zeT</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">Content Admins group <span style="background-color: #fff2cc">0x8d8780cfa0970a064e247e4a7829f0106b38d7f7</span></pre></div>
+<p style="margin-block-start: 1em; font-size: 11pt">In the commands that follow, substitute your own values for the items that start with a dollar sign. <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MASTER_TYPE</span> and <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MEZ_TYPE</span> are the Content Type IDs, <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MASTER_LIB</span> and <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MEZ_LIB</span> are the Library IDs, and <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$ACCESS_GROUP_ADDRESS</span> is the "Content Admins" Access Group address. For example, the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">MasterCreate.js</span> command might look like the following after substitution:</p>
+<div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-style: italic">node MasterCreate.js \</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-style: italic">  --libraryId </span><span style="background-color: #fff2cc;color: #f92672;font-style: italic">ilib3fm7YhNrmYBNsgNwFuUso1CRVFw3</span><span style="font-style: italic"> \</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-style: italic">  --type </span><span style="background-color: #fff2cc;color: #f92672;font-style: italic">iq__2tfLjovW8zMN9Yh6eLmwynX1Cbip</span><span style="font-style: italic"> \</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-style: italic">  --title "</span><span style="background-color: #fff2cc;font-style: italic">Test 1</span><span style="font-style: italic">" \</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-style: italic">  --files </span><span style="background-color: #fff2cc;font-style: italic">~/Downloads/Video.mp4</span></pre></div>
+<br>
+<ol style="font-size: 11pt">
+   <li>Create the Master:</li>
+   <p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#mastercreatejs">MasterCreate.js</a> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --libraryId <span style="font-style: italic">$MASTER_LIB</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --type <span style="font-style: italic">$MASTER_TYPE</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --title "<span style="font-style: italic">$YOUR_TITLE</span>" \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --files <span style="font-style: italic">$PATH_TO_YOUR_FILE</span></pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt">Sample output:</p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Create production master</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Looking up content type: iq__2tfLjovW8zMN9Yh6eLmwynX1Cbip...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Video.mp4: 0.0%</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Video.mp4: 100.0%</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Production master object created:</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">  Object ID: iq__4JhZtSENmDu7hTq91LEufzDnDpj3</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">  Version Hash: </span><span style="background-color: #fff2cc;font-size: 8pt">hq__6siNFi29bLmTmDAoSJ22t1dbszC7j2Y9KU2YupEuk2HdDr2LuhE5BMmJN6m5sRzJdn7UDpqGDF</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <li>Copy the <span style="font-weight: bold">Version Hash</span> output by the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">MasterCreate.js</span> script. This will need to be substituted in for <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MASTER_VERSION_HASH</span> in the next command.</li>
+   <p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <li>Create the <span style="font-weight: bold">Mezzanine</span> Object (and wait for transcoding to finish)</li><p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#mezcreatejs">MezCreate.js</a> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --libraryId <span style="font-style: italic">$MEZ_LIB</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --type <span style="font-style: italic">$MEZ_TYPE</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --title "<span style="font-style: italic">$YOUR_TITLE</span>" \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --masterHash <span style="font-style: italic">$MASTER_VERSION_HASH</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --abrProfile ../example-files/abr_profile_no_drm_store_encrypted.json \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --wait</pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt">Sample output:</p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Create Mezzanine offering 'default' for master hq__6siNFi29bLmTmDAoSJ22t1dbszC7j2Y9KU2YupEuk2HdDr2LuhE5BMmJN6m5sRzJdn7UDpqGDF</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Reading file elv-utils-js/example-files/abr_profile_no_drm_store_encrypted.json...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Looking up content type: iq__8SLzhEyJWiJ41BPezhswG56MUwL...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Creating new mezzanine object...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Starting Mezzanine Job(s)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Library ID: ilib29dvmbN91uyXRwcMX88CAs8q2zeT</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Object ID: iq__i4YaCPa6NTt5747C5XWeoWEPC3K</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Offering: default</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Write Token: tqw__HSRwEN24A4Di7L3fUDX3WdvgE8arN7RyyVdAbY8mG4i9wKhJbc7SbuUVm9o7Yp7311az6wRGpvmwdYoLMCf</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Write Node: http://localhost:8008/</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Progress:</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">run_state: running</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">estimated time left: unknown (not enough progress yet)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">run_state: finished</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">ABR mezzanine object created:</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">  Object ID: </span><span style="background-color: #fff2cc;font-size: 8pt">iq__i4YaCPa6NTt5747C5XWeoWEPC3K</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">  Version Hash: hq__LmVFMGjnvTRR61J4iPMajq9o4qEt3QnfopncBCUfVx9ggWPzfG9KayeCf5CMHdZj4XnjxiDcy7</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Waiting for publishing to finish and new object version to become available...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">  new version not available yet, waiting 15 seconds...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">New object version now available</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <li>Copy the <span style="font-weight: bold">Object ID</span> in the output. This will need to be substituted in for <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MEZ_OBJECT_ID</span> in the next command.</li>
+   <p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <li>Grant <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">manage</span> permission for the Mezzanine Object to the your <span style="font-weight: bold">Content Admins</span> group:</li><p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#objectaddgrouppermjs">ObjectAddGroupPerm.js</a> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --objectId <span style="font-style: italic">$MEZ_OBJECT_ID</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --groupAddress <span style="font-style: italic">$ACCESS_GROUP_ADDRESS</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --permission manage</pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt">Sample output:</p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Add 'manage' permission to iq__i4YaCPa6NTt5747C5XWeoWEPC3K for group 0x8d8780cfa0970a064e247e4a7829f0106b38d7f7</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Looking up library ID for object iq__i4YaCPa6NTt5747C5XWeoWEPC3K...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Found library ID: ilib29dvmbN91uyXRwcMX88CAs8q2zeT</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Adding permission: manage...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt">The <span style="font-weight: bold">Object ID</span> you copied in step 4 is the ID of your Mezzanine, and you can use the ID to jump directly to your mezzanine in the Fabric Browser by pasting it into the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">Find content by ID</span> box at top right of Fabric Browser then pressing Enter or clicking the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">Search</span> button</p>
+   <p style="margin-block-start: 1em; font-size: 11pt">You can also find your Mezzanine by clicking <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">Content</span> on the left sidebar and then on the row for your <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">"Title Mezzanines"</span> library.</p>
+   <p style="margin-block-start: 1em; font-size: 11pt">Once you are on the page for your Mezzanine object, click on the <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">Display</span> tab to play it (player will start with sound muted).</p>
+   <p style="margin-block-start: 1em; font-size: 11pt"><span style="font-weight: bold;font-style: italic">(OPTIONAL)</span><span style="font-style: italic"> </span>There are two additional steps that are common for most use cases:</p>
+   <li>Also grant <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">manage</span> permission for the <span style="font-weight: bold">Master</span> Object to your <span style="font-weight: bold">Content Admins</span> group (you will need to copy the <span style="font-weight: bold">Object ID</span> from output of step 1, "Create the Master", and substitute it for <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MASTER_OBJECT_ID</span>)</li><p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#objectaddgrouppermjs">ObjectAddGroupPerm.js</a> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --objectId <span style="font-style: italic">$MASTER_OBJECT_ID</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --groupAddress <span style="font-style: italic">$ACCESS_GROUP_ADDRESS</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --permission manage</pre></div>
+   <p style="margin-block-start: 1em; font-size: 11pt"></p>
+   <li>Set the <span style="font-weight: bold">Object Permission</span> on Mezzanine to <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-family: 'Roboto Mono';font-weight: 400">viewable</span> (you will need to copy the <span style="font-weight: bold">Object ID</span> from output of step 3, "Create the Mezzanine Object", and substitute it for <span style="background-color: #efefef;font-weight: bold;font-size: 10pt;font-style: italic;font-family: 'Roboto Mono';font-weight: 400">$MEZ_OBJECT_ID</span>)</li><p style="margin-block-start: 1em; font-size: 11pt"></p>
+<div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">node <a href="/docs/guides/media-ingest/elv-utils-js/utilities/#objectsetpermissionjs">ObjectSetPermission.js</a> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --objectId <span style="font-style: italic">$MEZ_OBJECT_ID</span> \</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">  --permission viewable</pre></div>
+<p style="margin-block-start: 1em; font-size: 11pt">Sample output:</p>
+<div class="guides-code"><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; border-top: 1px solid black; padding-top: 2px; margin-top: 1em; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Set permission on iq__i4YaCPa6NTt5747C5XWeoWEPC3K to viewable</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Initializing elv-client-js... (config URL: http://localhost:8008/config?qspace=dev&amp;self)</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Looking up library ID for object iq__i4YaCPa6NTt5747C5XWeoWEPC3K...</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Found library ID: ilib29dvmbN91uyXRwcMX88CAs8q2zeT</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Previous version hash: hq__ErxfDQX4tExvstzb8URyx9WG2BYBrWkAWB66kvzH6Hw3pkQKZzN8PmL6AGAftLyktCcataFxSW</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">New version hash: hq__FH1ZgDNyqr2Hj9eFRNNMvSdKfSpU3x5dpPufo2xWbnDKqiXrp9XFV7jDfgoFaXTwTt7aDgVh1t</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; padding-bottom: 0; margin-bottom: 0; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef"><span style="font-size: 8pt">Done.</span></pre><pre style="font-family: 'Consolas', monaco, monospace; font-weight: 500; font-size: 10pt; padding-top: 0; margin-top: 0; border-bottom: 1px solid black; padding-bottom: 1px; margin-bottom: 1em; border-radius: 0; color: black; margin-left: 2em; margin-right: 4em; line-height: 1.4; padding-left: 0.5em; padding-right: 0.5em; background-color: #efefef">&nbsp;</pre></div></ol>
+
+	
+</div>
+
+
+          </main>
+        </div>
+      </div>
+      <footer class="td-footer row d-print-none">
+  <div class="container-fluid">
+    <div class="row mx-md-2">
+      <div class="col-6 col-sm-4 text-xs-center order-sm-2">
+        
+        
+        
+<ul class="td-footer__links-list">
+  
+  <li class="td-footer__links-item" data-bs-toggle="tooltip" aria-label="Contact Us" data-bs-original-title="Contact Us">
+    <a target="_blank" rel="noopener" href="https://eluv.io/register" aria-label="Contact Us">
+      <i class="fa fa-envelope"></i>
+    </a>
+  </li>
+  
+  <li class="td-footer__links-item" data-bs-toggle="tooltip" aria-label="Twitter" data-bs-original-title="Twitter">
+    <a target="_blank" rel="noopener" href="https://twitter.com/EluvioInc" aria-label="Twitter">
+      <i class="fa-brands fa-x-twitter"></i>
+    </a>
+  </li>
+  
+</ul>
+
+        
+        
+      </div>
+      <div class="col-6 col-sm-4 text-end text-xs-center order-sm-3">
+        
+        
+        
+<ul class="td-footer__links-list">
+  
+  <li class="td-footer__links-item" data-bs-toggle="tooltip" aria-label="GitHub" data-bs-original-title="GitHub">
+    <a target="_blank" rel="noopener" href="https://github.com/eluv-io" aria-label="GitHub">
+      <i class="fab fa-github"></i>
+    </a>
+  </li>
+  
+</ul>
+
+        
+        
+      </div>
+      <div class="td-footer__copyright-etc col-12 col-sm-4 text-center py-2 order-sm-2">
+        <span>© 2025 Eluvio INC All Rights Reserved</span>
+        
+        
+      </div>
+    </div>
+  </div>
+</footer>
+    </div>
+    <script src="/js/main.min.1a6784303cc4b59f04774843a152f178f20917b22287abc5e39ce6428e579a58.js" integrity="sha256-GmeEMDzEtZ8Ed0hDoVLxePIJF7Iih6vF45zmQo5Xmlg=" crossorigin="anonymous"></script>
+<script defer="" src="/js/click-to-copy.min.73478a7d4807698aed7e355eb23f9890ca18fea3158604c8471746d046702bad.js" integrity="sha256-c0eKfUgHaYrtfjVesj+YkMoY/qMVhgTIRxdG0EZwK60=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@docsearch/js@3.6.0" integrity="sha512-FtDaTWf3IS29TLuYzTPlytjGqcXkwrzG9ivq7xXElnOZeiYTbcIy/hwXAgrrRNnI0+PfN+WFz4/+4phhJmuS8Q==" crossorigin="anonymous"></script>
+<script type="text/javascript">
+const containers = ['#docsearch-0', '#docsearch-1'];
+for (let c of containers) {
+  docsearch({
+    container: c,
+    appId: "IMSL0HICGG",
+    apiKey: "de741caa4095982233cceadd8dc7ded9",
+    indexName: "eluv",
+  });
+}
+</script>
+<script src="/js/tabpane-persist.js"></script>
+
+  
+</body></html>
