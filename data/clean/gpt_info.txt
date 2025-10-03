@@ -1,0 +1,18 @@
+URL: http://eluv.io
+
+Eluvio is the creator of the “Content Fabric,” a decentralized, protocol‑level content distribution and storage system. 
+The Eluvio platform aims to replace traditional CDNs, cloud storage, and aggregators for video, apps, and static content. 
+It promises ultra‑fast, efficient, and tamper‑proof streaming and download of content. 
+Streaming Media
+The system supports live streaming, video on demand (VOD), and archive monetization.
+Eluvio includes a “Media Wallet,” which is a personal content vault and interface for browsing, acquiring, and streaming media collectibles. 
+It supports blockchain‑based ownership, authorization, and tokenization (e.g. NFTs) of media assets. 
+Eluvio Live is a module of the platform for direct‑to‑fans live events, concerts, film premieres, and collectibles. 
+The platform implements forensic watermarking and tamper-proof content verification to reduce piracy and leaks. 
+It offers built‑in AI/ML content tagging, search, and discoverability features to help with content organization and monetization. 
+Eluvio claims it can reduce storage and bandwidth costs dramatically compared to legacy cloud/CDN systems. 
+The company has partnerships or use cases with media and entertainment companies, e.g. FOX, MGM, Warner Bros. 
+In 2024, Eluvio launched a European expansion and unveiled the “Casablanca Release” of their Content Fabric. 
+Eluvio provides support and aims for “always‑available” customer service for its streaming and delivery services. 
+Its GitHub repos include components for video watermarking, audio/video pipelines, transcoding, etc. 
+Eluvio was co‑founded by Michelle Munson and Serban Simu, who were also involved in building Aspera (acquired by IBM).

@@ -1,0 +1,21 @@
+URL: https://www.linkedin.com/company/eluv-io/about/
+
+Eluvio is transforming the management, distribution, and economics of premium video for content owners.  
+The Eluvio Content Fabric is a global platform service that enables just-in-time, low-latency content distribution, monetization, and asset servicing directly to consumers. Content is delivered directly from source as on-demand streams, live streams, and dynamic sequences–without the use of separate transcoding services, content delivery networks (CDNs), or aggregation services–and without creating file copies. 
+An embedded blockchain ledger, contract-backed content, and dynamic composition enable personalization, rights control, monetization, and re-use of media and metadata across properties and devices. Open source APIs are available for publishing content to the Fabric, streaming and downloading from the Fabric, and URL-based consumption of static and dynamic content from the Fabric.
+The Eluvio Content Fabric is being used by Tier 1 Hollywood studios, broadcasters, and new mobile streaming platforms to create more efficient, cost-effective, and faster digital supply chains. The Fabric was awarded the 2020 Engineering Excellence Award by the Hollywood Professional Association (HPA), the 2020 Best Use of Blockchain in Media Award by Cable and Satellite International (CSI), and other industry accolades.  
+Eluvio is led by Michelle Munson and Serban Simu, founders of Aspera, and a core team of innovators in content centric design, ML, blockchain ledgers, audio/video processing, and programmable media. The company also holds several patents in the areas of content networking, ML, blockchain, and cloud infrastructure.
+
+Website
+http://eluv.io
+Verified page 
+August 22, 2025
+Industry
+Software Development
+Company size
+11-50 employees
+38 associated members LinkedIn members who’ve listed Eluvio as their current workplace on their profile.
+Headquarters
+Berkeley, CA
+Founded
+2017
