@@ -92,7 +92,7 @@ async def scrape_article(url, context, session):
     page = await context.new_page()
     try:
         await page.goto(url, timeout=20000, wait_until="domcontentloaded")
-        await asyncio.sleep(3)  # let React hydrate
+        await asyncio.sleep(3) 
         html = await page.content()
     except Exception as e:
         logging.error(f"Error fetching {url}: {e}")

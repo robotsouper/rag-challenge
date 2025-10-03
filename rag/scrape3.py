@@ -87,7 +87,5 @@ async def scrape_case_epcr_tv():
             src = img["src"]
             await save_image(session, src, CASE_URL)
 
-        # Optionally, you can extract cleaned text or other data if needed
-
 if __name__ == "__main__":
     asyncio.run(scrape_case_epcr_tv())
