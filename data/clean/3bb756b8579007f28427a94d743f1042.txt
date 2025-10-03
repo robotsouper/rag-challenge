@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/imagn-images-and-eluvio-partner-to-build-next-generation-ai-editing-workflow
 
-二月 13th, 2025
+February 13th, 2025
 Imagn Images and Eluvio Partner to Build Next-Generation AI Editing Workflow for Professional Sports and Editorial Photography
 New York, NY and Berkeley, CA – February 11, 2025 – [Imagn Images](https://imagn.com/), the nation’s largest sports-image wire service, and [Eluvio](https://eluv.io/), the Content AI and Fabric pioneer, today announced a strategic pilot to revolutionize photo editing workflows. By leveraging multi-modal artificial intelligence (AI), multiple AI/ML (machine learning) models, and the Eluvio Content Fabric, this partnership aims to transform the way images are tagged, captioned, and processed.
 "We’ve been impressed with the Eluvio team and their ability to apply the latest tech to tagging digital photos, developing metadata, and creating captions," said Bruce Odle, President of Imagn Images. "At our massive scale of photo production—real-time coverage from over 10,000 sporting events per year – we’re looking for tools that help our photo editors increase editing speed without sacrificing quality or accuracy."

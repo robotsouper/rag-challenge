@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/2023-09-11-eluvio-demonstrates-new-live-streaming
 
-九月 11th, 2023
+September 11th, 2023
 Eluvio Demonstrates New Live Streaming, FAST, PVOD and Connected TV Experiences
 Eluvio Demonstrates New Live Streaming, FAST, PVOD and Connected TV Experiences
 Hyper efficient and open [Eluvio Content Fabric](https://eluv.io/) simplifies the functions of media clouds and CDNs into one decentralized protocol and saves 10x over legacy solutions for premium video streaming at scale

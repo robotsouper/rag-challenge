@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/eluvio-unveils-live-broadcast-distribution-ibc-2025
 
-九月 1st, 2025
+September 1st, 2025
 Eluvio Unveils Live Broadcast Distribution to Replace Satellite and Fiber Point-to-Point at IBC 2025
 - New capability replaces costly satellite and peer-to-peer fiber with Live Broadcast Feed Distribution (SMPTE 2110/2022 JPEG-XS/SRT/RTP) via the Eluvio Content Fabric and delivers global sub-second latency, built-in multi-path routing, and security, without cloud round trips or egress fees
 - The Eluvio Video Intelligence Editor (EVIE) now supports live automated highlights generation for multiple sports with a novel agentic AI pipeline combining frame-accurate, AI tagging, summarization, and search; Video intelligence features and personalized composition occur in place (“zero copy”) – avoiding video exports, reprocessing and excess turnaround time

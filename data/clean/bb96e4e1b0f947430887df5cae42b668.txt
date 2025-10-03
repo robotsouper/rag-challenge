@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/2023-04-13-telstra-eluvio-unveil
 
-四月 12th, 2023
+April 12th, 2023
 Telstra Broadcast Services, Dalet, and Eluvio Unveil End-to-End Video Service and Web3 Content Distribution Solution
 - Strategic integration of Telstra Broadcast Services' Master Control, Dalet Flex Media Asset Management, and Eluvio's Blockchain Content Fabric provides end-to-end video delivery and monetization platform for premium video providers across the globe
 - Enables cost-efficient and just-in-time video distribution directly from live streams or master files while removing dependencies on traditional third-party cloud storage, transcoding, OVP, and CDN suppliers

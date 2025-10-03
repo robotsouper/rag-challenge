@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/2024-09-05-bedrock-and-eluvio-announce-strategic-partnership
 
-九月 5th, 2024
+September 5th, 2024
 Bedrock and Eluvio Announce Strategic Partnership to Provide Unmatched-Efficiency for Streaming Content Delivery
 — Leading European streaming platform provider Bedrock to leverage Eluvio Content Fabric to bring disruptive streaming innovation to broadcasters and entertainment companies across Europe
 — Companies to demonstrate ultra low latency, ultra efficient delivery of premium live channels using Bedrock on Eluvio at IBC 2024

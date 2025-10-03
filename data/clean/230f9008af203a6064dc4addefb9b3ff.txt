@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/2024-04-09-eluvio-unveils-next-gen-content-fabric-and-new-applications
 
-四月 8th, 2024
+April 8th, 2024
 Eluvio Unveils Next-Gen Content Fabric and New Applications
 Eluvio Unveils Next-Gen Content Fabric and New Applications for Premium Live Streaming, PVOD, FAST, and Video Archive Monetization at NAB 2024
 - New Casablanca release provides streaming, download and monetization of any digital media content at scale without third-party media clouds or CDNs. Performance is fast, cost-efficient, and tamper-proof.

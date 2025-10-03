@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/eluvio-wins-2025-nab-show-product-of-the-year-award
 
-四月 9th, 2025
+April 9th, 2025
 Eluvio Wins 2025 NAB Show Product of the Year Award for the Content Fabric “Bangkok Release”
 LAS VEGAS, April 9, 2025 — [ Eluvio](https://eluv.io/) today announced its next-gen Eluvio Content Fabric - Bangkok Release and Application Suite was selected as a streaming technology award winner in the 2025 NAB Show Product of the Year Awards. This is the second year in a row that Eluvio has won the prestigious, official awards program that recognizes some of the most significant and promising new products and technologies showcased by exhibitors at NAB Show.
 Notably, Eluvio Content Fabric - Bangkok Release and Application Suite provides ultra-low latency global distribution of high frame rate broadcast transport streams with SRT outputs (less than 500 milliseconds globally) using standard Internet and the Content Fabric in addition to direct-to-consumer HLS/DASH distribution, all from the same single source object. This offers dramatic cost savings and consolidation over satellite distribution for broadcasters and allows the OTT to consumer (D2C) and the direct distribution to affiliates (B2B) to be distributed globally from one feed, with the lowest possible latency, built-in authorization, windowing, end-to-end encryption, analytics, and data-driven personalization.

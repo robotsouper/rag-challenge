@@ -1,6 +1,6 @@
 URL: https://eluv.io/about/news/eluvio-announces-content-fabric-bangkok-release
 
-三月 27th, 2025
+March 27th, 2025
 Eluvio Announces Content Fabric “Bangkok Release” for Next-Gen Video Distribution and Monetization at NAB 2025
 - Provides New Real-Time Transport Distribution for Global Low Latency Live Video & Dynamic Generation of SRT and other outputs in addition to D2C Low Latency DASH/HLS with Advanced Viewing Features
 - New state-of-the-art multi-modal Eluvio AI Stack capabilities provided with “Eluvio Video Intelligence Editor (EVIE)” for comprehensive, multi-modal AI search, creation, editing and sharing of clips, highlights, compositions, and image curation and playout (without file copies or egress)
