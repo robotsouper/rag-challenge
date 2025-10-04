@@ -1,75 +1,158 @@
-# Eluvio Q/A RAG Challenge
+# 🧩 Eluvio RAG Challenge — Project Report
 
-Your task is to implement a lightweight RAG agent which answers questions about Eluvio! For more information about RAG (retrieval augmented generation), check out this example: https://huggingface.co/blog/ngxson/make-your-own-rag. 
+## 📜 Steps Overview
 
-You will scrape publicly available information (our homepage for example https://eluv.io/), index it locally, and expose your agent through a local API.
+1. **Read instructions and documents** — reviewed challenge email, GitHub starter repository, and Hugging Face RAG examples.  
+2. **Planned** the architecture and data processing workflow.  
+3. **Checked `https://eluv.io/robots.txt`** to ensure all scraping activities were authorized before beginning.  
+4. **Scraping:** discovered that `<div id="app">` indicates a JavaScript-based Single Page Application (SPA).  
+   → Used **Playwright** to render the full DOM and **BeautifulSoup** to parse and extract text and images.  
+5. **Logging:** recorded every scraping operation. Logs are stored under `data/logs/` (excluded via `.gitignore` for best practice).  
+6. **Data cleaning:**  
+   - Extracted ~200 text files.  
+   - Removed duplicates (same content with different URL endings).  
+   - **OCRed 46 presentation slides** from [Eluvio Case Study — EPCR TV](https://eluv.io/case-studies/epcr-tv).  
+   - Manually reviewed ~130 `.txt` files to remove low-information content.  
+   - Final dataset: **94 high-quality text files**, plus 3 manually crafted documents (LinkedIn info, OCR summaries, and GPT-generated complements).  
+7. **Chunking & Indexing:**  
+   - Created `data/chunks.jsonl` (chunk size = 400 tokens, overlap = 50).  
+   - Built hybrid indexes (FAISS + BM25), fused results (20 + 20 → 30 → 8), and reranked using **LLaMA 3.2 3B**.  
+   - ✅ During scraping, preserved each chunk’s source URL, enabling automatic citation generation.  
+8. **Prompt design:** constructed prompts so the model outputs **answers with citations**, reducing hallucination. Increased answer token limit to 512 for more complete responses.  
+9. **Implemented Flask backend** (`server.py`) and tested `/ask`, `/ask_llm`, and `/health` endpoints.  
+10. **Evaluation dataset:** created 39 questions — 15 easy (fill-in-the-blank), 14 hard (multi-file semantic retrieval), 10 GPT-generated — each with a reference answer.  
+11. **Automated testing:** developed scripts that:  
+    - Feed questions → retrieve answers → grade answers (1 to 5).  
+    - Used a secondary API endpoint for grading.  
+    - Determined **top K = 8** yields best balance (avg score ≈ 4.5, ~8 s latency on RTX 4070 Laptop GPU).  
+    - Results stored in `./test/highlight_responses/` (`Question, Answer, My Answer, Grade` CSV format).  
+12. **Documentation:** organized notes, wrote this `README.md`, and added API documentation under `docs/api_docs/API_DOCUMENTATION.md`.  
 
 ---
 
-## Project Flow  
+## 📂 Important Files
 
-**Note**: you may use any language of your choice, but the provided examples and starter code use python. 
-
-1. **Scrape + Index**  
-   - Write an `index.py` script which scrapes or downloads reference data from Eluvio’s public site (https://eluv.io/) and/or other publicly available sources.  
-   - The script should also build a local searchable index of that data. You may use any search library of your choice. 
-   - Save the index to disk so it can be reused when serving requests.
-   - Please upload both the index itself as well as the creation script to your github repository.
-
-2. **Run a Local Server**  
-   - Create a `server.py` which exposes an HTTP API for users to query over `http://localhost:5000`.
-   - We have provided starter code for running an API via Flask. You may use this to save time so you can focus on your agent!
-   - The API should accept a question from the user and return an answer generated with the help of your index + language model.
-
-3. **Ask Questions**  
-   - Once the server is running, users can POST a question to the `/ask` endpoint and receive a JSON response.
+| File | Description |
+|------|--------------|
+| **`rag/scrape.py`** | Uses **Playwright** to render JavaScript pages and **BeautifulSoup** to extract text + images. Saves one `.txt` per URL to `data/raw/` and `data/clean/`. |
+| **`rag/chunk.py`** | Segments text into overlapping chunks (400 tokens, 50 overlap) via `tiktoken`. Output: `data/chunks.jsonl`. |
+| **`rag/embed_index.py`** | Converts chunks into a **hybrid FAISS + BM25 index**. Generates embeddings with Ollama’s `nomic-embed-text`, normalizes vectors, and stores `faiss.index`, `embeddings.npy`, `meta.parquet`, `bm25.pkl`, `idmap.json` under `index/`. |
+| **`rag/rerank.py`** | Performs **LLM-based reranking** using LLaMA 3.2:3B. Prompts model: `"You are ranking text chunks by how well they answer the question.
+"` and reorders top 30 candidates to select the 8 most relevant. |
+| **`rag/generate.py`** | Backend logic for `/ask` endpoint. Builds final prompt with system context + top chunks, queries the model, and returns answer + citations to Flask. |
 
 ---
 
-## Example User Flow
+## 🚧 Obstacles and Possible Improvements
 
-Please implement the flow below as closely as possible.
+1. **PDF inclusion:** Found 10 PDFs during scraping. Future work: OCR and index them for a richer knowledge base.  
+2. **Model compatibility:** Initial download of `llama3.2:3b` failed (“model corrupted”) due to an outdated Ollama version. Resolved after updating Ollama.  
+3. **Grading inconsistency:**  
+   - Example question: *“What does Eluvio reduce in media pipelines by avoiding duplication?”*  
+   - Correct answer: “Copies.”  
+   - Generated answer was fully correct but scored 4/5 when model was forced to output numbers only, yet scored 5/5 when reasoning was enabled.  
+   - Hypothesis: even a small 3B model uses an internal “reasoning head” for grading; allowing structured rationales and then extracting the score could improve stability.  
+4. **Hyperparameter exploration:** Tested `temperature = 0.3` (RAG) and `0.01` (grading). Differences minor; top-K and rerank have larger impact.  
+5. **Evaluation depth:** Future iterations should expand the test set or use longer, human-verified reference answers for fairer grading.  
 
-```bash
-# 1. Install dependencies
+---
+
+## ⚙️ How to Use
+
+Since the index is already built (`./index/`), you can run the agent immediately.  
+
+### 1️⃣ Install dependencies
+```
 pip install -r requirements.txt
+```
+> Tested with Python 3.9.13 (use version ≥ 3.9)
 
-# 2. Scrape data and build the local index
-python index.py
+---
 
-# 3. Start the server
+### 2️⃣ Verify Ollama and model
+Check if Ollama and the model are available:
+```
+ollama list
+```
+If `llama3.2:3b` is missing, pull it:
+```
+ollama pull llama3.2:3b
+```
+
+---
+
+### 3️⃣ Start the server
+```
 python server.py
+```
+This launches the API at:
+```
+http://127.0.0.1:5000
+```
 
-# 4. Ask a question
-curl -X POST "http://localhost:5000/ask" \
-     -H "Content-Type: application/json" \
-     -d '{"prompt":"What does eluvio do?"}'
+---
 
-# Example response
+### 4️⃣ Send a query
+```
+curl -X POST http://127.0.0.1:5000/ask      -H "Content-Type: application/json"      -d '{"prompt": "What anti-piracy feature is embedded in the Eluvio Fabric?"}'
+```
+
+**Expected Output**
+```
 {
-  "response": "Eluvio offers a unique platform for streaming, storage, and distribution of video over the internet that is simpler and more cost effective than traditional pipelines."
+  "response": "The Eluvio Fabric uses forensic watermarking as its anti-piracy feature.",
+  "citations": ["https://eluv.io/"],
+  "latency_ms": 7234
 }
 ```
 
 ---
 
-## Running the LLM
+### 5️⃣ Test the LLM directly (optional)
+You can query the base model without retrieval:
+```
+curl -X POST http://127.0.0.1:5000/ask_llm      -H "Content-Type: application/json"      -d '{"prompt": "Summarize Eluvio in one sentence."}'
+```
 
-Please use Ollama [https://ollama.com/] to host your LLM. For fairness, use either of the following models: `llama3.2:3b`, `llama3.2:1b`. These models are small and should be able to run on a laptop CPU. We will use ollama to evaluate your agent so you can assume Ollama is already running on the user's `http://localhost:11434`.
+---
 
-## Evaluation
+### 6️⃣ Check API health
+```
+curl http://127.0.0.1:5000/health
+```
+**Expected Output**
+```
+{
+  "status": "ok",
+  "ollama": true
+}
+```
 
-This project is intentionally open ended. You are free to use whatever strategies you can come up with to generate the best responses possible! Please explain your strategy in a README.md, and feel free to write about other things you may have tried or challenges you ran into. Your submission will be assessed by the quality of your agent's responses as well as the writeup of your strategy.
+---
 
-You may include example questions and responses from your agent in your writeup to showcase some examples you are particularly proud of.
+## 🧩 API Reference
 
-## Submission
+Full API documentation for `/ask`, `/ask_llm`, and `/health` is available in:  
+📄 [`docs/api_doc.md`](docs/api_doc.md)
 
-Please make a new **private** github repo (not a fork, as a private fork of a public repo is not allowed) and push your code to the new repo.  Then, invite the github user `elv-careers` as a read-only private collaborator on your repo.
+---
 
-#### (push instructions)
+## 🧠 Notes
 
-After you make the repo, these commands should result in pushing to the new repo (for github user with id "github_user", assuming you use ssh authentication):
+- All retrieved text data are **publicly accessible** from Eluvio’s website.  
+- Web scraping followed ethical and legal standards (`robots.txt` verified).  
+- The RAG pipeline is designed for **context-grounded, citation-supported** answers.  
+- Average query latency: ~8 seconds on RTX 4070 Laptop GPU (8 GB VRAM).  
+- The `/ask_llm` endpoint uses `temperature = 0.01` for deterministic grading; `/ask` uses `temperature = 0.3` for more natural answers.  
 
-    git remote set-url origin git@github.com:github_user/rag-challenge
-    git push origin main
+---
+
+## ❤️ Acknowledgment
+
+Special thanks to **ChatGPT** for technical assistance and debugging support throughout the project.
+
+---
+
+**Author:** Jim Fan  
+**Date:** October 2025  
+**Contact:** [GitHub: robotsouper](https://github.com/robotsouper)

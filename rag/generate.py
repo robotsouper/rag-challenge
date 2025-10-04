@@ -23,7 +23,7 @@ def select_context(query: str, max_chunks: int = 8, ctx_budget_tokens: int = CTX
         chunk_text = row["text"]
         t = estimate_tokens(chunk_text)
         if t > ctx_budget_tokens * 0.6:
-            chunk_text = chunk_text[:2000]  # char fallback; keeps code simple
+            chunk_text = chunk_text[:2000]
             row = row.copy()
             row["text"] = chunk_text
             t = estimate_tokens(chunk_text)

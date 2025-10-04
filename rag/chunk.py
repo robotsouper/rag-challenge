@@ -1,7 +1,7 @@
 import os, json
-import tiktoken  # or nltk
+import tiktoken 
 
-CHUNK_SIZE = 400   # tokens
+CHUNK_SIZE = 400 
 CHUNK_OVERLAP = 50
 
 def tokenize(text):
