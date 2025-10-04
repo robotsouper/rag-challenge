@@ -133,7 +133,7 @@ def ensure_sources_footer(answer_text: str, sources: List[Dict]) -> str:
 
     return answer_text.rstrip() + "\n" + "\n".join(lines)
 def answer(query: str) -> Dict:
-    chunks_df = select_context(query, max_chunks=8, ctx_budget_tokens=CTX_TOKEN_BUDGET)
+    chunks_df = select_context(query, max_chunks=6, ctx_budget_tokens=CTX_TOKEN_BUDGET)
     if chunks_df.empty:
         return {
             "response": "I’m not seeing enough information in the Eluvio corpus to answer that confidently.",

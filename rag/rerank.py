@@ -50,7 +50,7 @@ def reciprocal_rank_fusion(results, k=60):
     fused = sorted(ranks.items(), key=lambda x: x[1], reverse=True)
     return fused
 
-def rerank_with_llm(query, candidates, meta, topk=8):
+def rerank_with_llm(query, candidates, meta, topk=2):
     """Ask LLM to pick best chunks by relevance."""
     prompt = "You are ranking text chunks by how well they answer the question.\n"
     prompt += f"Question: {query}\n\n"
