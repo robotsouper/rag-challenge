@@ -46,14 +46,13 @@
 
 1. **PDF inclusion:** Found 10 PDFs during scraping. Future work: OCR and index them for a richer knowledge base.  
 2. **Model compatibility:** Initial download of `llama3.2:3b` failed (“model corrupted”) due to an outdated Ollama version. Checked relevant issue post. Resolved after updating Ollama.  
-3. **Grading inconsistency:**  
-   - Example question: *“What does Eluvio reduce in media pipelines by avoiding duplication?”*  
-   - Correct answer: “Copies.”  
-   - Generated answer: "Eluvio reduces duplication in media pipelines by avoiding the creation of file copies, as stated on their website [2]. This is achieved through their Content Fabric platform, which delivers content directly from source as on-demand streams, live streams, and dynamic sequences without creating separate transcoding services, content delivery networks (CDNs), or aggregation services. This approach eliminates the need for duplication, resulting in reduced storage and bandwidth costs compared to legacy cloud/CDN systems [1]./n/n Sources:/n
-[1] Eluvio is the creator of the “Content Fabric,” a decentralized, protocol‑level content distribution and storage system. — URL: http://eluv.io
-[2] Eluvio is transforming the management, distribution, and economics of premium video for content owners. — URL: https://www.linkedin.com/company/eluv-io/about/"/n
-   - Generated answer was fully correct but scored 4/5 when model was forced to output numbers only, yet scored 5/5 when reasoning was enabled.  
-   - Hypothesis: even a small 3B model uses an internal “reasoning head” for grading; allowing structured rationales and then extracting the score could improve stability.  
+3. **Generated answer:**  
+     “Eluvio reduces duplication in media pipelines by avoiding the creation of file copies, as stated on their website [2]. This is achieved through their Content Fabric platform, which delivers content directly from source as on-demand streams, live streams, and dynamic sequences without creating separate transcoding services, content delivery networks (CDNs), or aggregation services. This approach eliminates the need for duplication, resulting in reduced storage and bandwidth costs compared to legacy cloud/CDN systems [1].  
+
+     **Sources:**  
+     [1] Eluvio is the creator of the “Content Fabric,” a decentralized, protocol-level content distribution and storage system. — URL: http://eluv.io  
+     [2] Eluvio is transforming the management, distribution, and economics of premium video for content owners. — URL: https://www.linkedin.com/company/eluv-io/about/  
+   - The generated answer was **fully correct** but received a score of **4/5** when the grading model was forced to output numbers only, and **5/5** when reasoning was enabled.  
 4. **Hyperparameter exploration:** Tested `temperature = 0.3` (RAG) and `0.01` (grading). Differences minor; top-K and rerank have larger impact.  
 5. **Evaluation depth:** Future iterations should expand the test set or use longer, human-verified reference answers for fairer grading.  
 
@@ -134,7 +133,7 @@ curl http://127.0.0.1:5000/health
 
 ## 🧩 API Reference
 
-Full API documentation for `/ask`, `/ask_llm`, and `/health` is available in:  
+Full API documentation for `/ask` is available in:  
 📄 [`docs/api_doc.md`](docs/api_doc.md)
 
 ---
@@ -145,7 +144,6 @@ Full API documentation for `/ask`, `/ask_llm`, and `/health` is available in:
 - Web scraping followed ethical and legal standards (`robots.txt` verified).  
 - The RAG pipeline is designed for **context-grounded, citation-supported** answers.  
 - Average query latency: ~8 seconds on RTX 4070 Laptop GPU (8 GB VRAM).  
-- The `/ask_llm` endpoint uses `temperature = 0.01` for deterministic grading; `/ask` uses `temperature = 0.3` for more natural answers.  
 
 ---
 
