@@ -35,7 +35,7 @@ Internally performs:
 **Request**
 
 ```bash
-curl -X POST http://127.0.0.1:5000/ask -H "Content-Type: application/json" -d '{"prompt": "What anti-piracy feature is embedded in the Eluvio Fabric?"}'
+    curl -X POST http://127.0.0.1:5000/ask -H "Content-Type: application/json" -d '{"prompt": "What anti-piracy feature is embedded in the Eluvio Fabric?"}'
 ```
 
 **Request Body**
