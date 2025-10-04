@@ -39,7 +39,7 @@
 | **`rag/embed_index.py`** | Converts chunks into a **hybrid FAISS + BM25 index**. Generates embeddings with Ollama’s `nomic-embed-text`, normalizes vectors, and stores `faiss.index`, `embeddings.npy`, `meta.parquet`, `bm25.pkl`, `idmap.json` under `index/`. |
 | **`rag/rerank.py`** | Performs **LLM-based reranking** using **LLaMA 3.2:3B**. Prompts the model with `"You are ranking text chunks by how well they answer the question."` and reorders the top 30 retrieved candidates to select the 8 most relevant. |
 | **`rag/generate.py`** | Backend logic for `/ask` endpoint. Builds final prompt with system context + top chunks, queries the model, and returns answer + citations to Flask. |
-
+| **`test/auto_test.py`** | Automate test procedures, read csv from ./test/question_set.csv, and output csv reponses to ./test/responses. Several highlighted responses are in ./test/highlight_responses. |
 ---
 
 ## 🚧 Obstacles and Possible Improvements
