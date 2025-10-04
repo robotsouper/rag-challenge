@@ -23,7 +23,6 @@ def select_context(query: str, max_chunks: int = 8, ctx_budget_tokens: int = CTX
         chunk_text = row["text"]
         t = estimate_tokens(chunk_text)
         if t > ctx_budget_tokens * 0.6:
-            # very large chunk; take a trimmed excerpt
             chunk_text = chunk_text[:2000]  # char fallback; keeps code simple
             row = row.copy()
             row["text"] = chunk_text
@@ -119,13 +118,8 @@ def ensure_sources_footer(answer_text: str, sources: List[Dict]) -> str:
     if not sources:
         return answer_text
 
-    # Find [n] citations used in the text
     used_nums = {int(m.group(1)) for m in CITATION_PATTERN.finditer(answer_text)}
-
-    # Filter sources to only those used
     filtered_sources = [s for s in sources if s["n"] in used_nums]
-
-    # Fallback: if none were cited, keep all
     if not filtered_sources:
         filtered_sources = sources
 
@@ -151,14 +145,22 @@ def answer(query: str) -> Dict:
     prompt = build_prompt(query, context_blocks)
     raw_answer = generate_with_ollama(prompt, max_tokens=ANS_TOKEN_BUDGET, temperature=0.1)
 
-    # Prune sources to only those cited in the model output
     used_nums = {int(m.group(1)) for m in CITATION_PATTERN.finditer(raw_answer)}
     filtered_sources = [s for s in sources if s["n"] in used_nums] or sources
 
-    final_text = ensure_sources_footer(raw_answer, filtered_sources)
+    remap = {}
+    new_sources = []
+    for i, s in enumerate(filtered_sources, start=1):
+        remap[s["n"]] = i
+        new_sources.append({"n": i, "url": s["url"], "title": s.get("title", "")})
 
-    # Return only the filtered sources in JSON
-    citations = [{"n": s["n"], "url": s["url"]} for s in filtered_sources]
+    final_text = raw_answer
+    for old, new in remap.items():
+        final_text = final_text.replace(f"[{old}]", f"[{new}]")
+
+    final_text = ensure_sources_footer(final_text, new_sources)
+
+    citations = [{"n": s["n"], "url": s["url"]} for s in new_sources]
 
     return {
         "response": final_text,

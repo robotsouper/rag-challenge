@@ -62,7 +62,7 @@ logging.basicConfig(
 # ]
 
 
-NEWS_URLS = ["https://www.telstrainternational.com/en/news-research/case-studies/telstra-eluvio-uefa-euro-2024-radio-international-sound-streaming-service"]
+NEWS_URLS = ["https://finance.yahoo.com/news/buy-flash-nft-just-weeks-161953677.html"]
 # # Helpers
 # async def save_image(session, img_url, referer_url):
 #     """Download and save image from a given URL."""
