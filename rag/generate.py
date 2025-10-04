@@ -89,7 +89,7 @@ def build_prompt(query: str, context_blocks: str) -> str:
         f"Answer (with citations):"
     )
 
-def generate_with_ollama(prompt: str, max_tokens: int = ANS_TOKEN_BUDGET, temperature: float = 0.2) -> str:
+def generate_with_ollama(prompt: str, max_tokens: int = ANS_TOKEN_BUDGET, temperature: float = 0.3) -> str:
     resp = requests.post(
         "http://localhost:11434/api/generate",
         json={

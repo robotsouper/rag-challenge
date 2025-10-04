@@ -1,0 +1,41 @@
+Question,Answer
+What traditional infrastructure does Eluvio's Content Fabric aim to replace?,CDNs
+"What type of content delivery does Eluvio enable that is ultra-fast, efficient, and tamper-proof?",Streaming
+What technology does Eluvio integrate to manage content ownership and distribution?,Blockchain
+What type of contracts does Eluvio use to control access and monetization?,Smart contracts
+"Besides lower latency, what other benefit does Eluvio provide compared to cloud storage?",Reduced cost
+What forms of streaming does Eluvio support in its platform?,"Live streaming, VOD, and archive monetization"
+Which traditional system for organizing and managing media does Eluvio eliminate?,Content management systems
+"What does the Eluvio Media Wallet allow users to acquire, store, and stream?",Collectibles
+What anti-piracy feature is embedded in the Eluvio Fabric?,Forensic watermarking
+What type of tokenized assets does Eluvio support for media?,NFTs
+Over what type of network does the Eluvio Content Fabric distribute content?,Decentralized nodes
+What built-in feature protects premium content on Eluvio’s platform?,DRM
+What does Eluvio reduce in media pipelines by avoiding duplication?,Copies
+What does Eluvio enable by transforming live streams without duplication?,VoD
+What costly affiliate delivery methods can Eluvio replace?,"Satellite and fiber"
+How does Eluvio achieve both cost savings and reduced latency compared to traditional CDNs?,"By combining decentralized nodes with blockchain contracts and eliminating cloud middlemen."
+What two main technologies differentiate Eluvio from legacy content delivery systems?,"Decentralization and blockchain smart contracts."
+How does Eluvio handle both live streaming and on-demand video without duplicating files?,"It uses zero-copy progressive live-to-VOD transformation inside the Fabric."
+Why can Eluvio replace satellite distribution for affiliates?,"Because it provides sub-second latency MPEG-TS/SRT/RTP global delivery at lower cost."
+What feature ensures both content security and ownership tracking in Eluvio?,"Blockchain-based authorization with built-in DRM."
+How do forensic watermarking and blockchain complement each other in Eluvio?,"Watermarking deters piracy while blockchain ensures ownership records."
+What makes Eluvio attractive for both content creators and distributors?,"It lowers costs, ensures tamper-proof ownership, and enables direct-to-consumer delivery."
+How does the Eluvio AI stack improve media search and summarization?,"By applying inline multi-modal AI models directly on video, audio, and image data within the Fabric."
+What is unique about Eluvio’s Video Intelligence Editor (EVIE)?,"It enables clip creation and sharing directly from the Fabric without exporting or duplicating files."
+How does Eluvio combine decentralization with AI for video management?,"It embeds AI tagging, summarization, and search into the decentralized Content Fabric."
+Why does the Eluvio Fabric support both DRM and NFTs?,"To enable secure premium streaming and blockchain-based ownership of digital assets."
+How do Eluvio’s cost reductions benefit broadcasters?,"They replace expensive CDN and satellite infrastructure with a single decentralized platform."
+What combination allows Eluvio to offer ultra-low latency streaming?,"Decentralized delivery nodes and real-time blockchain-driven control."
+"How does Eluvio integrate storage, streaming, and AI without file movement?","It processes media inline in the Fabric, avoiding duplication and external transfers."
+What is Eluvio’s core product?,"The Content Fabric, a decentralized content distribution and storage protocol."
+What does the Content Fabric replace?,"Traditional CDNs, cloud storage, and media aggregators."
+Who are some of Eluvio’s media partners?,"FOX, MGM, and Warner Bros."
+What blockchain feature is built into Eluvio?,"Smart contracts for rights management and media tokenization."
+Does Eluvio support live streaming?,"Yes, with ultra-low latency and premium quality."
+What is Eluvio’s Media Wallet?,"A personal vault for owning, streaming, and collecting digital media."
+How does Eluvio fight piracy?,"By using forensic watermarking and tamper-proof verification."
+Can Eluvio handle AI workloads?,"Yes, it integrates AI for tagging, transcription, summarization, and search."
+What makes Eluvio cost-efficient?,"It eliminates redundant copies and middlemen, lowering distribution costs."
+What industries benefit most from Eluvio?,"Media & entertainment, especially companies needing secure, scalable streaming."
+

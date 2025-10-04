@@ -63,10 +63,8 @@ async def fetch_js(page, url):
     try:
         await page.goto(url, timeout=20000, wait_until="domcontentloaded")
 
-        # extra wait for React to hydrate
         await asyncio.sleep(3)
 
-        # specifically wait for article content
         try:
             await page.wait_for_selector("h1, article, .news-article", timeout=15000)
         except:
@@ -93,11 +91,9 @@ async def crawl(url, context, session, depth=0, max_depth=5):
 
     logging.info(f"[CRAWL] depth={depth} url={url}")
 
-    # open a new tab
     page = await context.new_page()
     try:
         await page.goto(url, timeout=20000, wait_until="domcontentloaded")
-        # wait for SPA to hydrate
         await asyncio.sleep(3)
         try:
             await page.wait_for_selector("body", timeout=8000)
@@ -114,13 +110,12 @@ async def crawl(url, context, session, depth=0, max_depth=5):
     if not html:
         return
 
-    # Save raw HTML
     fname = hashlib.md5(url.encode()).hexdigest()
     raw_path = os.path.join(RAW_DIR, f"{fname}.html")
     with open(raw_path, "w", encoding="utf-8") as f:
         f.write(html)
 
-    # Save cleaned text
+
     text = clean_html(html, url)
     if text:
         clean_path = os.path.join(CLEAN_DIR, f"{fname}.txt")
@@ -128,7 +123,7 @@ async def crawl(url, context, session, depth=0, max_depth=5):
             f.write(f"URL: {url}\n\n{text}")
         logging.info(f"[TEXT] Saved {url}")
 
-    # Save images (static DOM is enough for <img>)
+
     soup = BeautifulSoup(html, "lxml")
     for img in soup.find_all("img", src=True):
         img_url = urljoin(url, img["src"])
@@ -136,7 +131,6 @@ async def crawl(url, context, session, depth=0, max_depth=5):
         if parsed.scheme in ("http", "https"):
             await save_image(session, img_url, url)
 
-    # Discover links from live DOM (React SPA)
     links = []
     try:
         page2 = await context.new_page()
@@ -152,12 +146,12 @@ async def crawl(url, context, session, depth=0, max_depth=5):
 
         if parsed.scheme not in ("http", "https"):
             continue
-        # allow eluv.io and its subdomains
+
         if DOMAIN not in parsed.netloc:
             continue
 
         if link.lower().endswith(".pdf"):
-            save_pdf_link(link)   # dedup handled by pdf_seen
+            save_pdf_link(link)   
             continue
 
         await crawl(link, context, session, depth + 1, max_depth)

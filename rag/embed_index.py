@@ -65,24 +65,20 @@ def main():
     D = X.shape[1]
     print(f"Embedded {X.shape[0]} chunks; dim={D}")
 
-    # 2) Build FAISS cosine-sim index (normalize + inner product)
     Xn = l2_normalize(X)
     faiss_index = faiss.IndexFlatIP(D)
     faiss_index.add(Xn)
     faiss.write_index(faiss_index, os.path.join(INDEX_DIR, "faiss.index"))
 
-    # 3) Persist raw embeddings (optional but handy)
+
     np.save(os.path.join(INDEX_DIR, "embeddings.npy"), X)
 
-    # 4) Save metadata
     pd.DataFrame(metas).to_parquet(os.path.join(INDEX_DIR, "meta.parquet"))
 
-    # 5) Build BM25 lexical index
     bm25 = BM25Okapi(bm25_docs)
     with open(os.path.join(INDEX_DIR, "bm25.pkl"), "wb") as f:
         pickle.dump(bm25, f)
 
-    # 6) Save a tiny id→url map for quick lookups
     idmap = [{"id": i, "url": m["url"], "start": m["start"], "end": m["end"]} for i, m in enumerate(metas)]
     with open(os.path.join(INDEX_DIR, "idmap.json"), "w", encoding="utf-8") as f:
         json.dump(idmap, f, ensure_ascii=False, indent=2)
