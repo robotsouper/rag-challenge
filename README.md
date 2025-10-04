@@ -37,8 +37,7 @@
 | **`rag/scrape.py`** | Uses **Playwright** to render JavaScript pages and **BeautifulSoup** to extract text + images. Saves one `.txt` per URL to `data/raw/` and `data/clean/`. |
 | **`rag/chunk.py`** | Segments text into overlapping chunks (400 tokens, 50 overlap) via `tiktoken`. Output: `data/chunks.jsonl`. |
 | **`rag/embed_index.py`** | Converts chunks into a **hybrid FAISS + BM25 index**. Generates embeddings with Ollama’s `nomic-embed-text`, normalizes vectors, and stores `faiss.index`, `embeddings.npy`, `meta.parquet`, `bm25.pkl`, `idmap.json` under `index/`. |
-| **`rag/rerank.py`** | Performs **LLM-based reranking** using LLaMA 3.2:3B. Prompts model: `"You are ranking text chunks by how well they answer the question.
-"` and reorders top 30 candidates to select the 8 most relevant. |
+| **`rag/rerank.py`** | Performs **LLM-based reranking** using **LLaMA 3.2:3B**. Prompts the model with `"You are ranking text chunks by how well they answer the question."` and reorders the top 30 retrieved candidates to select the 8 most relevant. |
 | **`rag/generate.py`** | Backend logic for `/ask` endpoint. Builds final prompt with system context + top chunks, queries the model, and returns answer + citations to Flask. |
 
 ---
